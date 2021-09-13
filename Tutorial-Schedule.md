@@ -5,7 +5,7 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 1 - Monday 27th September 2021 (week 39 of 52)
+## Week 1 - Monday 4th October 2021 (week 40 of 52)
 
 1. 1030-1050: TBC
 2. 1100-1120: TBC
@@ -20,7 +20,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 11. 1630-1650: TBC
 12. 1700-1720: TBC
 
-## Week 2 - Monday 4th October 2021 (week 40 of 52)
+## Week 2 - Monday 11th October 2021 (week 41 of 52)
 
 1. 1030-1050: TBC
 2. 1100-1120: TBC
@@ -35,7 +35,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 11. 1630-1650: TBC
 12. 1700-1720: TBC
 
-## Week 3 - Monday 11th October 2021 (week 41 of 52)
+## Week 3 - Monday 18th October 2021 (week 42 of 52)
 
 1. 1030-1050: TBC
 2. 1100-1120: TBC
@@ -50,7 +50,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 11. 1630-1650: TBC
 12. 1700-1720: TBC
 
-## Week 4 - Monday 18th October 2021 (week 42 of 52)
+## Week 4 - Monday 25th October 2021 (week 43 of 52)
 
 1. 1030-1050: TBC
 2. 1100-1120: TBC
@@ -65,7 +65,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 11. 1630-1650: TBC
 12. 1700-1720: TBC
 
-## Week 5 - Monday 25th October 2021 (week 43 of 52)
+## Week 5 - Monday 1st November 2021 (week 44 of 52)
 
 1. 1030-1050: TBC
 2. 1100-1120: TBC
@@ -80,7 +80,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 11. 1630-1650: TBC
 12. 1700-1720: TBC
 
-## Week 6 - Monday 1st November 2021 (week 44 of 52)
+## Week 6 - Monday 8th November 2021 (week 45 of 52)
 
 1. 1030-1050: TBC
 2. 1100-1120: TBC
@@ -95,7 +95,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 11. 1630-1650: TBC
 12. 1700-1720: TBC
 
-## Week 7 - Monday 8th November 2021 (week 45 of 52)
+## Week 7 - Monday 15th November 2021 (week 46 of 52)
 
 1. 1030-1050: TBC
 2. 1100-1120: TBC
@@ -110,7 +110,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 11. 1630-1650: TBC
 12. 1700-1720: TBC
 
-## Week 8 - Monday 15th November 2021 (week 46 of 52)
+## Week 8 - Monday 22nd November 2021 (week 47 of 52)
 
 1. 1030-1050: TBC
 2. 1100-1120: TBC
@@ -125,7 +125,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 11. 1630-1650: TBC
 12. 1700-1720: TBC
 
-## Week 9 - Monday 22nd November 2021 (week 47 of 52)
+## Week 9 - Monday 29th November 2021 (week 48 of 52)
 
 1. 1030-1050: TBC
 2. 1100-1120: TBC
@@ -140,22 +140,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 11. 1630-1650: TBC
 12. 1700-1720: TBC
 
-## Week 10 - Monday 29th November 2021 (week 48 of 52)
-
-1. 1030-1050: TBC
-2. 1100-1120: TBC
-3. 1130-1150: TBC
-4. 1200-1220: TBC
-5. 1230-1250: TBC
-6. 1400-1420: TBC
-7. 1430-1450: TBC
-8. 1500-1520: TBC
-9. 1530-1550: TBC
-10. 1600-1620: TBC
-11. 1630-1650: TBC
-12. 1700-1720: TBC
-
-## Week 11 - Monday 6th December 2021 (week 49 of 52)
+## Week 10 - Monday 6th December 2021 (week 49 of 52)
 
 1. 1030-1050: TBC
 2. 1100-1120: TBC
