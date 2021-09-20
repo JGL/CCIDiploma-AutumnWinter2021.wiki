@@ -7,6 +7,6 @@
 - Favourite song (at the moment): [Illusory Motion by Elder](https://beholdtheelder.bandcamp.com/album/the-gold-silver-sessions)
 - Favourite musicians: Radiohead
 - Favourite writer: [Jorge Luis Borges](https://en.wikipedia.org/wiki/Jorge_Luis_Borges)
-- Favourite book (at the moment): [How to Read Water by Tristan Gooley](https://www.naturalnavigator.com/how-to-read-water/)
+- Favourite book (at the moment): [CAPS LOCK - How capitalism took hold of graphic design, and how to escape from it ](https://www.valiz.nl/en/publications/caps-lock.html)
 - Favourite artist: [Agnes Martin](https://en.wikipedia.org/wiki/Agnes_Martin) or [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)
-- Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the second time on lockdown, after I got injured
+- Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
