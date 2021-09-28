@@ -35,3 +35,13 @@
 - Favourite book at the moment? [The Light Fantastic by Terry Pratchett](https://en.wikipedia.org/wiki/The_Light_Fantastic)
 - Favourite artist at the moment: [Plastercast Theatre, specifically Sound Cis-tem](https://www.theguardian.com/stage/2021/sep/02/sound-cistem-review-disco-explores-trans-identity)
 - Favourite thing to do at the moment: Been back on my animal crossing bullshit making my tiny village empire (https://lolpics.com/wp-content/uploads/2021/06/1623564547255.jpeg)
+
+Elliott Luke Highmore www.janarmean.co.uk
+How you want people to address you? Elliott, he/him
+How you are feeling today? Stylish
+What course are you doing at UAL? BA Fine Art: Painting @ Camberwell
+What is your favourite song at the moment? Playground Love by Air
+What is your book at the moment? Notes from Underground by Dostoevsky 
+Who is your favourite artist at the moment? Jason Brooks [https://artspace.myshopify.com/collections/prints-hedkandi](https://artspace.myshopify.com/collections/prints-hedkandi)
+What is your favourite thing to do at the moment? Home decorating
+What is your Instagram? [@](https://www.instagram.com/jgl/)lordhighmore
