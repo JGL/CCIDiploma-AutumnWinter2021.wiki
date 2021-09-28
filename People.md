@@ -30,7 +30,7 @@
 
 - How to you want people to address you? Finn, they/them
 - How are you feeling today? excited and ready
-- What course are you doing at UAL? The Diploma
+- What course are you doing at UAL? BA Graphic Communication Design at Central Saint Martins
 - Favourite song at the moment? [Your Favourite Sidekick by underscores + 8485](https://www.youtube.com/watch?v=79Ll_65fbFg) and when I'm in a more chill mood [Sleeping On the Blacktop by Colter Wall](https://www.youtube.com/watch?v=qSYkikkitS0&ab_channel=Original16)
 - Favourite book at the moment? [CAPS LOCK - The Light Fantastic by Terry Pratchett](https://en.wikipedia.org/wiki/The_Light_Fantastic)
 - Favourite artist at the moment: [Plastercast Theatre, specifically Sound Cis-tem](https://www.theguardian.com/stage/2021/sep/02/sound-cistem-review-disco-explores-trans-identity)
