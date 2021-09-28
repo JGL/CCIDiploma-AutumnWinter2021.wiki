@@ -49,6 +49,6 @@ Elliott Luke Highmore www.janarmean.co.uk
 - How are you feeling today? Girlbossified
 - What course are you doing at UAL? BA Graphic Communication Design @ Central Saint Martins + CCI Diploma
 - Favourite song at the moment? [Remind Me - Röyksopp](https://www.youtube.com/watch?v=LZcqazdE7TM)
-- Favourite book at the moment? [Snow Crash by Neal Stephenson]
+- Favourite book at the moment? [Snow Crash](https://en.wikipedia.org/wiki/Snow_Crash)
 - Favourite artist at the moment: [Thomas Webb](https://webb.site/)
-- Favourite thing to do at the moment: Frag in Quake
+- Favourite thing to do at the moment: Frag in [Quake](https://www.youtube.com/watch?v=CGj4gXyCzg0)
