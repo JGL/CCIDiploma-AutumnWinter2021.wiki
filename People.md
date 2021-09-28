@@ -43,10 +43,10 @@ Elliott Luke Highmore www.janarmean.co.uk
 - What is your favourite song at the moment? Playground Love by Air
 - What is your book at the moment? Notes from Underground by Dostoevsky 
 
-[Jordan Sterry] aka [Profound Assassin - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+[Jordan Sterry](https://www.instagram.com/jordan.sterry/) aka [Profound Assassin - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Jordan, he/him
-- How are you feeling today? Girlbossified
+- How are you feeling today? ~~Broke~~ Baroque
 - What course are you doing at UAL? BA Graphic Communication Design @ Central Saint Martins + CCI Diploma
 - Favourite song at the moment? [Remind Me - Röyksopp](https://www.youtube.com/watch?v=LZcqazdE7TM)
 - Favourite book at the moment? [Snow Crash](https://en.wikipedia.org/wiki/Snow_Crash)
