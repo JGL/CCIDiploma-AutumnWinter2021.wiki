@@ -25,3 +25,13 @@
 - Favourite song at the moment? [Rever by Bicep](https://www.youtube.com/watch?v=ynuTFCdICVM)
 - Favourite artist at the moment: Yuri Suzuki, check his latest installation [here](https://www.mayfairldn.com/stories/sonic-boom/)
 - Favourite thing to do at the moment: (Slowly) Learning how to produce music and play with sound in [Ableton](https://www.ableton.com)
+
+[Finn Weaver](https://www.instagram.com/finnweaver/) aka [Smilin Menace - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Finn, they/them
+- How are you feeling today? excited and ready
+- What course are you doing at UAL? The Diploma
+- Favourite song at the moment? [Your Favourite Sidekick by underscores + 8485](https://www.youtube.com/watch?v=79Ll_65fbFg) and when I'm in a more chill mood [Sleeping On the Blacktop by Colter Wall](https://www.youtube.com/watch?v=qSYkikkitS0&ab_channel=Original16)
+- Favourite book at the moment? [CAPS LOCK - The Light Fantastic by Terry Pratchett](https://en.wikipedia.org/wiki/The_Light_Fantastic)
+- Favourite artist at the moment: [Plastercast Theatre, specifically Sound Cis-tem](https://www.theguardian.com/stage/2021/sep/02/sound-cistem-review-disco-explores-trans-identity)
+- Favourite thing to do at the moment: Been back on my animal crossing bullshit making my tiny village empire (https://lolpics.com/wp-content/uploads/2021/06/1623564547255.jpeg)
