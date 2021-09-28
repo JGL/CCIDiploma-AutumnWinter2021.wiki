@@ -4,7 +4,7 @@
 - How are you feeling today? Excited!
 - What course are you doing at UAL? I'm a lecturer on the Diploma in Creative Computing at the Creative Computing Institute
 - Favourite song at the moment? [Sandstone by Nathan Fake](https://bleep.com/release/245260-nathan-fake-sandstone?lang=en)
-- Favourite book at the moment? [How capitalism took hold of graphic design, and how to escape from it ](https://www.valiz.nl/en/publications/caps-lock.html)
+- Favourite book at the moment? [CAPS LOCK -How capitalism took hold of graphic design, and how to escape from it ](https://www.valiz.nl/en/publications/caps-lock.html)
 - Favourite artist at the moment: [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
 
@@ -32,6 +32,6 @@
 - How are you feeling today? excited and ready
 - What course are you doing at UAL? BA Graphic Communication Design at Central Saint Martins
 - Favourite song at the moment? [Your Favourite Sidekick by underscores + 8485](https://www.youtube.com/watch?v=79Ll_65fbFg) and when I'm in a more chill mood [Sleeping On the Blacktop by Colter Wall](https://www.youtube.com/watch?v=qSYkikkitS0&ab_channel=Original16)
-- Favourite book at the moment? [CAPS LOCK - The Light Fantastic by Terry Pratchett](https://en.wikipedia.org/wiki/The_Light_Fantastic)
+- Favourite book at the moment? [The Light Fantastic by Terry Pratchett](https://en.wikipedia.org/wiki/The_Light_Fantastic)
 - Favourite artist at the moment: [Plastercast Theatre, specifically Sound Cis-tem](https://www.theguardian.com/stage/2021/sep/02/sound-cistem-review-disco-explores-trans-identity)
 - Favourite thing to do at the moment: Been back on my animal crossing bullshit making my tiny village empire (https://lolpics.com/wp-content/uploads/2021/06/1623564547255.jpeg)
