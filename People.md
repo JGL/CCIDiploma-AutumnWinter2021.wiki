@@ -53,7 +53,7 @@ Elliott Luke Highmore www.janarmean.co.uk
 - Favourite artist at the moment: [Thomas Webb](https://webb.site/)
 - Favourite thing to do at the moment: Frag in [Quake](https://www.youtube.com/watch?v=CGj4gXyCzg0)
 
-[Connie Radford] aka [Scratchin Pupil - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+Connie Radford aka [Scratchin Pupil - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Connie, she/her
 - How are you feeling today? Happy to be here
