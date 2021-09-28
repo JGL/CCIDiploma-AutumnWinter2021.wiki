@@ -42,6 +42,13 @@ Elliott Luke Highmore www.janarmean.co.uk
 - What course are you doing at UAL? BA Fine Art: Painting @ Camberwell
 - What is your favourite song at the moment? Playground Love by Air
 - What is your book at the moment? Notes from Underground by Dostoevsky 
-- Who is your favourite artist at the moment? Jason Brooks [https://artspace.myshopify.com/collections/prints-hedkandi](https://artspace.myshopify.com/collections/prints-hedkandi)
-- What is your favourite thing to do at the moment? Home decorating
-- What is your Instagram? [@](https://www.instagram.com/jgl/)lordhighmore
+
+[Jordan Sterry] aka [Profound Assassin - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Jordan, he/him
+- How are you feeling today? Girlbossified
+- What course are you doing at UAL? BA Graphic Communication Design @ Central Saint Martins + CCI Diploma
+- Favourite song at the moment? [Remind Me - Röyksopp](https://www.youtube.com/watch?v=LZcqazdE7TM)
+- Favourite book at the moment? [Snow Crash by Neal Stephenson]
+- Favourite artist at the moment: [Thomas Webb](https://webb.site/)
+- Favourite thing to do at the moment: Frag in Quake
