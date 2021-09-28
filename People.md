@@ -61,3 +61,13 @@ Connie Radford aka [Scratchin Pupil - via the Wu-Tang name generator that Donald
 - Favourite song at the moment? [Blisters - serpentwithfeet](https://www.youtube.com/watch?v=KQP8eDX1RTU)
 - Favourite book at the moment? [Men With Out Women- Haruki Murakami, or any Murakami book](https://www.harukimurakami.com/book/men-without-women)
 - Favourite thing to do at the moment: Let someone else's friendly cat in through my window.
+
+[James Gibbons-Macgregor](insta @james_gm_101) aka jgl aka cyber aka [Gentlemen Bastard  - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? James, he/him
+- How are you feeling today? Tired but excited!
+- What course are you doing at UAL? I'm a lecturer on the Diploma in Creative Computing at the Creative Computing Institute
+- Favourite song at the moment? Whether The Weather - MYD (Laurent Garnier Remix)
+- Favourite book at the moment? The 99% Invisible City by Roman Mars
+- Favourite artist at the moment: Kevin McGloghlin https://www.instagram.com/kevinmcgloughlin_gram/
+- Favourite thing to do at the moment: Watch the mighty AFC Wimbledon playing at our new stadium.
