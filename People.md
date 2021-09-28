@@ -14,5 +14,5 @@
 - What course are you doing at UAL? I am from BA Fine Art (3D pathway) at CSM taking this year to complete a Diploma in Creative Computing at the Creative Computing Institute
 - Favourite song at the moment? [Smiling at the Ground- Quadeca]
 - Favourite book at the moment? [Love Song by written by Abi Morgan - It's a play performed by my favourite theatre company (Frantic Assembly), I love reading scripts!] [Favourite academic book I discovered a few months ago is by Edmund Burke: A philosophical Inquiry into the Origin of our Ideas of the Sublime and Beautiful - I am fascinatated by how the concept is developing currently!]
-- Favourite artist at the moment: [Haroon Mirza](https://www.lissongallery.com/artists/haroon-mirza) [John Franzen] (http://johnfranzen.com/each-line-one-breath.html)
+- Favourite artist at the moment: [Haroon Mirza](https://www.lissongallery.com/artists/haroon-mirza) 
 - Favourite thing to do at the moment: Gaming! I recently got myself a gaming PC so I am exploring a bunch of new games, getting carried away in the virtual world. I also play a lot of football when the weather allows me to do so :)
