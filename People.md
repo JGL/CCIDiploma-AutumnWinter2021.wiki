@@ -8,6 +8,7 @@
 - Favourite artist at the moment: [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
 
+[Klaudia Pacharew] (My nickname since primary school is Mini because I was the smallest and it's carried on all these years hence the username 'miniklaudia' :))
 - How to you want people to address you? Klaudia, she/her
 - How are you feeling today? Excited but also a little anxious! - I guess it's a good thing on the first day!
 - What course are you doing at UAL? I am from BA Fine Art (3D pathway) at CSM taking this year to complete a Diploma in Creative Computing at the Creative Computing Institute
