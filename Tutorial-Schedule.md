@@ -9,7 +9,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 1. 1030-1050: Alex-Vasile Pavelescu
 7. 1430-1450: Vanessa Atanes-Enepi
-2. 1500-1520: Vlad Balan
+2. 1500-1520: Beatrice Bredikyte
 3. 1530-1550: Isabella Bassi
 4. 1600-1620: Callume Beale
 5. 1630-1650: Maria Bernal Abracos
