@@ -16,3 +16,12 @@
 - Favourite book at the moment? [Love Song by written by Abi Morgan - It's a play performed by my favourite theatre company (Frantic Assembly), I love reading scripts!] [Favourite academic book I discovered a few months ago is by Edmund Burke: A philosophical Inquiry into the Origin of our Ideas of the Sublime and Beautiful - I am fascinatated by how the concept is developing currently!]
 - Favourite artist at the moment: [Haroon Mirza](https://www.lissongallery.com/artists/haroon-mirza) 
 - Favourite thing to do at the moment: Gaming! I recently got myself a gaming PC so I am exploring a bunch of new games, getting carried away in the virtual world. I also play a lot of football when the weather allows me to do so :)
+
+[Vlad Bălan](https://www.instagram.com/vlad__balan/) aka [Tuff Conqueror - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Vlad, he/him
+- How are you feeling today? Hopeful
+- What course are you doing at UAL? I'm a student on BA Graphic Communication Design at Central Saint Martins
+- Favourite song at the moment? [Rever by Bicep](https://www.youtube.com/watch?v=ynuTFCdICVM)
+- Favourite artist at the moment: Yuri Suzuki, check his latest installation [here](https://www.mayfairldn.com/stories/sonic-boom/)
+- Favourite thing to do at the moment: (Slowly) Learning how to produce music and play with sound in [Ableton](https://www.ableton.com)
