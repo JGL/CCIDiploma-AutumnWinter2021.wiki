@@ -52,3 +52,12 @@ Elliott Luke Highmore www.janarmean.co.uk
 - Favourite book at the moment? [Snow Crash](https://en.wikipedia.org/wiki/Snow_Crash)
 - Favourite artist at the moment: [Thomas Webb](https://webb.site/)
 - Favourite thing to do at the moment: Frag in [Quake](https://www.youtube.com/watch?v=CGj4gXyCzg0)
+
+[Connie Radford] aka [Scratchin Pupil - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Connie, she/her
+- How are you feeling today? Happy to be here
+- What course are you doing at UAL? BA Fine Art Painting @ Camberwell + CCI Diploma 
+- Favourite song at the moment? [Blisters - serpentwithfeet] (https://www.youtube.com/watch?v=KQP8eDX1RTU)
+- Favourite book at the moment? [Men With Out Women- Haruki Murakami, or any Murakami book] (https://www.harukimurakami.com/book/men-without-women)
+- Favourite thing to do at the moment: Let someone else's friendly cat in through my window.
