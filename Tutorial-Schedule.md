@@ -7,18 +7,14 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 1 - Monday 4th October 2021 (week 40 of 52)
 
-1. 1030-1050: TBC
-2. 1100-1120: TBC
-3. 1130-1150: TBC
-4. 1200-1220: TBC
-5. 1230-1250: TBC
-6. 1400-1420: TBC
-7. 1430-1450: TBC
-8. 1500-1520: TBC
-9. 1530-1550: TBC
-10. 1600-1620: TBC
-11. 1630-1650: TBC
-12. 1700-1720: TBC
+1. 1030-1050: Alex-Vasile Pavelescu
+7. 1430-1450: Vanessa Atanes-Enepi
+2. 1500-1520: Vlad Balan
+3. 1530-1550: Isabella Bassi
+4. 1600-1620: Callume Beale
+5. 1630-1650: Maria Bernal Abracos
+6. 1700-1720: Zachary Berry
+7. 1730-1750: Timeea Bolobita
 
 ## Week 2 - Monday 11th October 2021 (week 41 of 52)
 
