@@ -155,7 +155,7 @@ Jordan Hall aka [Intellectual Professional - via the Wu-Tang name generator (htt
 - Favourite artist at the moment: Illustrator, Ernst Haeckel (He was also a philosopher and marine biologist). I love the colours, shapes and textures in his [drawings](http://www.rarebooksberlin.de/fileadmin/haeckel_artforms.pdf). It looks like he made that s*** up!
 - Favourite thing to do at the moment: I've been watching a lot of synthesiser videos. [From this](https://youtu.be/4SBDH5uhs4Q) .. [to this.](https://youtu.be/trZtOaB65w8)
 
-Maria Bernal aka [[Tuff Criminal - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino]](https://www.mess.be/inickgenwuname.php)
+Maria Bernal aka Tuff Criminal - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino (https://www.mess.be/inickgenwuname.php)
 
 - How to you want people to address you? Maria is fine, although most friends call me Meri (pronounced Mary lol, that's sort of the spanish version). She/her.
 - How are you feeling today? tired but good 
