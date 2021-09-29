@@ -154,3 +154,13 @@ Jordan Hall aka [Intellectual Professional - via the Wu-Tang name generator (htt
 - Favourite book at the moment? 'Who Shot Ya?' By Ernie Panicciol. It's a pictorial of early HipHop culture. I've got the book, but here is an archive of nearly 20,000 of Ernie's [photographs.](https://digital.library.cornell.edu/?f[collection_tesim][]=Ernie+Paniccioli+Photo+Archive&view=gallery) sUPErrr CoOOl.
 - Favourite artist at the moment: Illustrator, Ernst Haeckel (He was also a philosopher and marine biologist). I love the colours, shapes and textures in his [drawings](http://www.rarebooksberlin.de/fileadmin/haeckel_artforms.pdf). It looks like he made that s*** up!
 - Favourite thing to do at the moment: I've been watching a lot of synthesiser videos. [From this](https://youtu.be/4SBDH5uhs4Q) .. [to this.](https://youtu.be/trZtOaB65w8)
+
+Maria Bernal :)
+
+- How to you want people to address you? Maria is fine, although most friends call me Meri (pronounced Mary lol, that's sort of the spanish version). She/her.
+- How are you feeling today? tired but good 
+- What course are you doing at UAL? Performance design at csm and CCI
+- Favourite song at the moment? Age of love (charlotte de witte & enrico sangiuliano remix)
+- Favourite book at the moment? Lonely city by Olivia Liang
+- Favourite artist at the moment: idk I have none, maybe Andreu Slim (https://www.instagram.com/andreuslim/?hl=es)? He's not very famous compared to other artists but his work is genuine, poetic and inspiring.
+- Favourite thing to do at the moment: take my camcorder with me and film friends and random stuff. And go to the movies. 
