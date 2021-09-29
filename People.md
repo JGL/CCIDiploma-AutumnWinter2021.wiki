@@ -98,5 +98,5 @@ Célune Gabriella ama Acheampong aka [X-cessive Lover - via the Wu-Tang name gen
 ♡ What course are you doing at UAL? BA Graphic Communication Design @ Central Saint Martins and CCI Diploma.
 ♡ Favourite song at the moment? [Bunny Is A Rider](https://open.spotify.com/track/1rYABrDmfqVmJMwaNJBUUb?si=056bd71f76a746d4) by Caroline Polacheck.
 ♡ Favourite book at the moment? Does fanfiction count...
-♡ Favourite artist at the moment: Simone Rocha; her SS22 collection is ['a “big old disturbed, beautiful lullaby”.'(https://www.vogue.co.uk/news/gallery/simone-rocha-ss22).
+♡ Favourite artist at the moment: Simone Rocha; her SS22 collection is ['a “big old disturbed, beautiful lullaby”.'](https://www.vogue.co.uk/news/gallery/simone-rocha-ss22).
 ♡ Favourite thing to do at the moment: Turning fantasies into reality.
