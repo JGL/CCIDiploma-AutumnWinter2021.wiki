@@ -80,3 +80,13 @@ Constance Balaam <3
 - Favourite book at the moment? the last thing I read was Hello Kitty's guide to Japan xx
 - Favourite artist at the moment: Josiane Pozi and Klein
 - Favourite thing to do at the moment: comfort eat
+
+[Alice Deptiva](https://deptiva.com) aka [Tuff Destroyer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How do you want people to address you? Alice, she/her, they/them.
+- How are you feeling today? Pretty Crescent Fresh!
+- What course are you doing at UAL? Fine Art: Painting @ Camberwell.
+- Favourite song at the moment? [Heroin In Tahiti - Nuda per Satana](https://www.youtube.com/watch?v=Zt89YWSwc2U) for those moments when a modern take on '60s Italian Occult B-movie soundtrack psychedelia is necessary, and [Chrome Hoof - Kestral Dawn](https://www.youtube.com/watch?v=JuOuHwPWyxk) for when it isn't. Pretty sure that Chrome Hoof video was filmed near Coalhouse Fort in Essex btw, which is where I grew up.
+- Favourite book at the moment? [Ghosts of My Life: Writings on Depression, Hauntology and Lost Futures by Mark Fisher](https://www.goodreads.com/book/show/20863042-ghosts-of-my-life). It's almost entirely stuff from his [blog](http://k-punk.abstractdynamics.org/) and is more of a gateway into the concept of hauntology, but I'm all about that so if I have to choose just one book, it'll be that. I miss Mark Fisher.
+- Favourite artist at the moment: So, so, so many. Always. But I'm going to say [Terence Koh](https://en.wikipedia.org/wiki/Terence_Koh), because his 2004 work [These Decades That We Never Sleep, Black Drums](https://www.saatchigallery.com/artist/terence_koh_new) is that one artwork above all that I wish, wish, wish I would've made, and I will spend the rest of my life trying to make my own Black Drums. I'll never succeed, of course, and that's the best part.
+- Favourite thing to do at the moment: Make ridiculous sound improvs with voice, guitar, electric violin, theremin and synths via an eyewatering number of FX pedals. Hardware-only these days, and I'm so into it. Also playing with faulty scanners.
