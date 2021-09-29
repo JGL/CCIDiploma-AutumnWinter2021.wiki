@@ -95,8 +95,8 @@ Célune Gabriella ama Acheampong aka [X-cessive Lover - via the Wu-Tang name gen
 
 - How do you want people to address you? Célune, or the nickname my sister gave me, Lules; she/they.
 - How are you feeling today? Romantic and mellow.
-- What course are you doing at UAL? BA Graphic Communication Design @ Central Saint Martins and, now, the CCI Diploma.
-- Favourite song at the moment? [Bunny Is A Rider](https://open.spotify.com/track/1rYABrDmfqVmJMwaNJBUUb?si=056bd71f76a746d4) by Caroline Polacheck.
+- What course are you doing at UAL? BA Graphic Communication Design @ Central Saint Martins and, now, the CC Diploma.
+- Favourite song at the moment? [Bunny Is A Rider](https://open.spotify.com/track/1rYABrDmfqVmJMwaNJBUUb?si=056bd71f76a746d4) by Caroline Polachek.
 - Favourite book at the moment? Does fanfiction count...
 - Favourite artist at the moment: Simone Rocha; her SS22 collection is ['a “big old disturbed, beautiful lullaby”.'](https://www.vogue.co.uk/news/gallery/simone-rocha-ss22).
 - Favourite thing to do at the moment: Turning fantasies into reality.
