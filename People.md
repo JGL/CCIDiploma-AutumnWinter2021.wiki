@@ -110,3 +110,13 @@ April Chu
 - Favourite book at the moment? currently reading [Minor Detail by Adania Shibli](https://fitzcarraldoeditions.com/books/minor-detail)
 - Favourite artist at the moment: [Jirka Skála](https://gettoworkjirka.cz/), "Helvetica Concentrated" is cool
 - Favourite thing to do at the moment: just moved to london so i've been walking everywhere instead of taking transport
+
+Kate Fisher 
+
+How to you want people to address you? Kate, she/her
+How are you feeling today? Better
+What course are you doing at UAL? Fine Art (3D)
+Favourite song at the moment? Anything by Billie Eilish
+Favourite book at the moment? The Sexual Politics of meat by Carol J. Adams
+Favourite artist at the moment: Sarah Lucas, forever and always <3
+Favourite thing to do at the moment: Bunny cuddles with my 2 mini lops Reg and Nellie or hanging out with my baby Frizzle Polish hen, Maud.
