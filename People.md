@@ -146,7 +146,7 @@ How to you want people to address you? Zak, he/him
 
 Jordan Hall aka [Intellectual Professional - via the Wu-Tang name generator (https://www.mess.be/inickgenwuname.php).
 
-- How to you want people to address you? They/Them
+- How do you want people to address you? They/Them
 & Lol, well..I have so many nicknames and I do love me a lil switch up. Aside from calling me Jordan, you can generally call me: Jord,Jords and J. Although, if ur feeling snazzy you can go for; Kode, Bones, J-Dog, Bourbon, Wavi, Hydro, Nadroj, George or Herdy. *Yes, I do in fact respond to them all. No I did not choose them ALL ;D But yep I Love names! To have one name would feel stagnant for me.
 - How are you feeling today? Pleased with the day and excited for tomorrow.
 - What course are you doing at UAL? Illustration and Visual Media + CCI
