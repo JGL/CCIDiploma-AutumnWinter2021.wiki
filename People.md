@@ -153,4 +153,4 @@ Jordan Hall aka [Intellectual Professional - via the Wu-Tang name generator (htt
 - Favourite song at the moment? Stunk between Junk by Puzzle and Ale House Blues by Stasis.
 - Favourite book at the moment? 'Who Shot Ya?' By Ernie Panicciol. It's a photo archive of early HipHop culture.
 - Favourite artist at the moment: Illustrator, Ernst Haeckel (He was also a philosopher and marine biologist). I love the colours, shapes and textures in his drawings. It looks like he made that s*** up!
-- Favourite thing to do at the moment: I've been watching a lot of synthesiser videos. From this [..](https://youtu.be/4SBDH5uhs4Q) to this [..](https://www.youtube.com/watch?v=trZtOaB65w8)
+- Favourite thing to do at the moment: I've been watching a lot of synthesiser videos. [From this](https://youtu.be/4SBDH5uhs4Q) .. [to this.](https://youtu.be/trZtOaB65w8)
