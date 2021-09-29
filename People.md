@@ -144,6 +144,13 @@ How to you want people to address you? Zak, he/him
 - Check out my website: https://www.zacharyberry.co.uk
 ***
 
-***
+Jordan Hall aka [Intellectual Professional - via the Wu-Tang name generator (https://www.mess.be/inickgenwuname.php).
 
-***
+- How to you want people to address you? They/Them
+& Lol, well..I have so many nicknames and I do love me a lil switch up. Aside from calling me Jordan, you can generally call me: Jord,Jords and J. Although, if ur feeling snazzy you can go for; Kode, Bones, J-Dog, Bourbon, Wavi, Hydro, Nadroj, George or Herdy. *Yes, I do in fact respond to them all. No I did not choose them ALL ;D But yep I Love names! To have one name would feel stagnant for me.
+- How are you feeling today? Pleased with the day and excited for tomorrow.
+- What course are you doing at UAL? Illustration and Visual Media + CCI
+- Favourite song at the moment? Stunk between Junk by Puzzle and Ale House Blues by Stasis.
+- Favourite book at the moment? 'Who Shot Ya?' By Ernie Panicciol. It's a photo archive of early HipHop culture.
+- Favourite artist at the moment: Illustrator, Ernst Haeckel (He was also a philosopher and marine biologist). I love the colours, shapes and textures in his drawings. It looks like he made that s*** up!
+- Favourite thing to do at the moment: I've been watching a lot of synthesiser videos. From this [..](https://youtu.be/4SBDH5uhs4Q) to this [..](https://www.youtube.com/watch?v=trZtOaB65w8)
