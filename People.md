@@ -154,3 +154,12 @@ Jordan Hall aka [Intellectual Professional - via the Wu-Tang name generator (htt
 - Favourite book at the moment? 'Who Shot Ya?' By Ernie Panicciol. It's a photo archive of early HipHop culture.
 - Favourite artist at the moment: Illustrator, Ernst Haeckel (He was also a philosopher and marine biologist). I love the colours, shapes and textures in his drawings. It looks like he made that s*** up!
 - Favourite thing to do at the moment: I've been watching a lot of synthesiser videos. [From this](https://youtu.be/4SBDH5uhs4Q) .. [to this.](https://youtu.be/trZtOaB65w8)
+
+🌱🦔 jade nicklin  @jnckln on insta
+- How to you want people to address you? jade, she/her
+- How are you feeling today? yes
+- What course are you doing at UAL? ba illustration camberwell
+- Favourite song at the moment? persian love by holger czukay
+- Favourite book at the moment? reading lolita in tehran by Azar Nafisi
+- Favourite artist at the moment: theaster gates
+- Favourite thing to do at the moment: go to the library and touch all the books 🤪
