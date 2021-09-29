@@ -164,3 +164,13 @@ Maria Bernal aka [Tuff Criminal - via the Wu-Tang name generator that Donald Glo
 - Favourite book at the moment? [The Lonely City](https://en.wikipedia.org/wiki/The_Lonely_City) by Olivia Liang
 - Favourite artist at the moment: idk I have none, maybe [Andreu Slim](https://www.instagram.com/andreuslim/?hl=es) ? He's not very famous compared to other artists but his work is genuine, colloquial and inspiring.
 - Favourite thing to do at the moment: take my camcorder with me and film friends and random stuff. And go to the movies. 
+
+
+Caitriona aka Cat aka [Smilin� Desperado - via the Wu-Tang name generator (https://www.mess.be/inickgenwuname.php)
+
+- How to you want people to address you? she/her
+- How are you feeling today? optimistic 
+- What course are you doing at UAL? Graphic and media design at LCC
+- Favourite song at the moment? Pedestrian by m1llionz
+- Favourite artist at the moment: Tigris https://www.tigris.li
+- Favourite thing to do at the moment: Trying out blender :) 
