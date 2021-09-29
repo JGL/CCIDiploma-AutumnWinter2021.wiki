@@ -132,3 +132,10 @@ Antonia Del Ens aka [Intellectual Mastermind - via the Wu-Tang name generator th
 - Favourite artist at the moment: [Zineb Sedaria](https://www.zinebsedira.com)
 - Favourite thing to do at the moment: Study subjects completely unrelated to my practice. I've been looking into Psychology and sense memory
 
+How to you want people to address you? Zak, he/him
+How are you feeling today? pretty good
+What course are you doing at UAL? BA Fine Art (3d Pathway)
+Favourite song at the moment? Between the Buttons by French 79
+Favourite book at the moment? 1Q84 by Murakami and Dawn of the New Everything by Jaron Lanier
+Favourite artist at the moment: Barry Wark or Ryoichi Kurokawa
+Favourite thing to do at the moment: Sit on my new sofa
