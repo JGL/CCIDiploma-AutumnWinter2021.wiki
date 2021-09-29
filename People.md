@@ -81,7 +81,7 @@ Constance Balaam <3
 - Favourite artist at the moment: Josiane Pozi and Klein
 - Favourite thing to do at the moment: comfort eat
 
-[Alice Deptiva](https://deptiva.com) aka [Tuff Destroyer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+[Alice Deptiva](https://deptiva.com) (that links to my website, and my woefully neglected art Insta can be found [here](https://www.instagram.com/alicedeptiva/)) aka [Tuff Destroyer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How do you want people to address you? Alice, she/her, they/them.
 - How are you feeling today? Pretty Crescent Fresh!
