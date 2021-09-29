@@ -160,7 +160,7 @@ Maria Bernal :)
 - How to you want people to address you? Maria is fine, although most friends call me Meri (pronounced Mary lol, that's sort of the spanish version). She/her.
 - How are you feeling today? tired but good 
 - What course are you doing at UAL? Performance design at csm and CCI
-- Favourite song at the moment? Age of love (charlotte de witte & enrico sangiuliano remix)
-- Favourite book at the moment? Lonely city by Olivia Liang
-- Favourite artist at the moment: idk I have none, maybe Andreu Slim (https://www.instagram.com/andreuslim/?hl=es)? He's not very famous compared to other artists but his work is genuine, poetic and inspiring.
+- Favourite song at the moment? [Age Of Love - The Age Of Love (Charlotte de Witte & Enrico Sangiuliano Remix)](https://www.youtube.com/watch?v=0YVvcTIGy40)
+- Favourite book at the moment? [The Lonely City](https://en.wikipedia.org/wiki/The_Lonely_City) by Olivia Liang
+- Favourite artist at the moment: idk I have none, maybe [Andreu Slim](https://www.instagram.com/andreuslim/?hl=es) ? He's not very famous compared to other artists but his work is genuine, poetic and inspiring.
 - Favourite thing to do at the moment: take my camcorder with me and film friends and random stuff. And go to the movies. 
