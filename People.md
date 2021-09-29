@@ -119,4 +119,15 @@ Kate Fisher
 - Favourite song at the moment? Anything by Billie Eilish
 - Favourite book at the moment? The Sexual Politics of meat by Carol J. Adams
 - Favourite artist at the moment: Sarah Lucas, forever and always <3
-- Favourite thing to do at the moment: Bunny cuddles with my 2 mini lops Reg and Nellie or hanging out with my baby Frizzle Polish hen, Maud.
+- Favourite thing to do at the moment: Bunny cuddles with my 2 mini lops Reg and Nellie or hanging out with my baby Frizzle Polish hen, 
+Maud.
+
+Antonia Del Ens aka [Intellectual Mastermind - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Antonia, she/they
+- How are you feeling today? Confused.com
+- What course are you doing at UAL? Fine Art in the 3D Pathway + CCI
+- Favourite song at the moment? Photograph by offonoff (https://open.spotify.com/track/0PkpRtJqrwuXhbdtJuQm7E?si=9e3af1bdadbd4739) a good song for transport
+- Favourite book at the moment? A Wild Sheep Chase by Haruki Murakami (https://www.harukimurakami.com/book/a-wild-sheep-chase)
+- Favourite artist at the moment: Zineb Sedaria (https://www.zinebsedira.com)
+- Favourite thing to do at the moment: Study subjects completely unrelated to my practice. I've been looking into Psychology and sense memory
