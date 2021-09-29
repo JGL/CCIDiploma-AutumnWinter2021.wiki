@@ -71,3 +71,12 @@ Connie Radford aka [Scratchin Pupil - via the Wu-Tang name generator that Donald
 - Favourite book at the moment? The 99% Invisible City by Roman Mars
 - Favourite artist at the moment: Kevin McGloghlin https://www.instagram.com/kevinmcgloughlin_gram/
 - Favourite thing to do at the moment: Watch the mighty AFC Wimbledon playing at our new stadium.
+
+Constance Balaam <3
+- How do you want people to address you? Connie, she/her
+- How are you feeling today? not sure!
+- What course are you doing at UAL? just completed Ba Fine Art at Central Saint Martins
+- Favourite song at the moment? Mexican Dream by Piero Piccioni (makes me feel like I'm in a romantic film lolz)
+- Favourite book at the moment? the last thing I read was Hello Kitty's guide to Japan xx
+- Favourite artist at the moment: Josiane Pozi and Klein
+- Favourite thing to do at the moment: comfort eat
