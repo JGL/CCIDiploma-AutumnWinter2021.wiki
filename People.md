@@ -93,10 +93,10 @@ Constance Balaam <3
 
 Célune Gabriella ama Acheampong aka [X-cessive Lover - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
-- How do you want people to address you? Célune, or the nickname my sister gave me, Lules; she/her, they/them.
+- How do you want people to address you? Célune (suh-loon), or the nickname my sister gave me, Lules; she/her, they/them.
 - How are you feeling today? Romantic and mellow.
 - What course are you doing at UAL? BA Graphic Communication Design @ Central Saint Martins and, now, the CC Diploma.
-- Favourite song at the moment? [Bunny Is A Rider](https://open.spotify.com/track/1rYABrDmfqVmJMwaNJBUUb?si=056bd71f76a746d4) by Caroline Polachek has a chokehold on me.
+- Favourite song at the moment? [Bunny Is A Rider](https://open.spotify.com/track/1rYABrDmfqVmJMwaNJBUUb?si=056bd71f76a746d4) by Caroline Polachek has me in a sweet chokehold. 
 - Favourite book at the moment? Does fanfiction count...
 - Favourite artist at the moment: Simone Rocha; her SS22 collection is ['a “big old disturbed, beautiful lullaby”.'](https://www.vogue.co.uk/news/gallery/simone-rocha-ss22).
-- Favourite thing to do at the moment: Turning fantasies into reality.
+- Favourite thing to do at the moment: Turning my fantasies into reality.
