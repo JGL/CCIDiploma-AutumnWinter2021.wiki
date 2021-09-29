@@ -100,3 +100,13 @@ Célune Gabriella ama Acheampong aka [X-cessive Lover - via the Wu-Tang name gen
 - Favourite book at the moment? Does fanfiction count...
 - Favourite artist at the moment: Simone Rocha; her SS22 collection is ['a “big old disturbed, beautiful lullaby”.'](https://www.vogue.co.uk/news/gallery/simone-rocha-ss22)
 - Favourite thing to do at the moment: Turning my fantasies into reality.
+
+April Chu
+
+- How do you want people to address you? April, she/her
+- How are you feeling today? sunny :-)
+- What course are you doing at UAL? graduate diploma @ cci
+- Favourite song at the moment? [yogijogi - SUMIN, slom](https://open.spotify.com/track/2bmUFtt07qLcarsVlfE7VZ?si=bcc449df04114427) is on first thing every morning!!!!
+- Favourite book at the moment? currently reading [Minor Detail by Adania Shibli](https://fitzcarraldoeditions.com/books/minor-detail)
+- Favourite artist at the moment: [Jirka Skála](https://gettoworkjirka.cz/), "Helvetica Concentrated" is cool
+- Favourite thing to do at the moment: just moved to london so i've been walking everywhere instead of taking transport
