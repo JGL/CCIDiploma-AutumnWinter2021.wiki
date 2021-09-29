@@ -90,3 +90,13 @@ Constance Balaam <3
 - Favourite book at the moment? [Ghosts of My Life: Writings on Depression, Hauntology and Lost Futures by Mark Fisher](https://www.goodreads.com/book/show/20863042-ghosts-of-my-life). It's almost entirely stuff from his [blog](http://k-punk.abstractdynamics.org/) and is more of a gateway into the concept of hauntology, but I'm all about that so if I have to choose just one book, it'll be that. I miss Mark Fisher.
 - Favourite artist at the moment: So, so, so many. Always. But I'm going to say [Terence Koh](https://en.wikipedia.org/wiki/Terence_Koh), because his 2004 work [These Decades That We Never Sleep, Black Drums](https://www.saatchigallery.com/artist/terence_koh_new) is that one artwork above all that I wish, wish, wish I would've made, and I will spend the rest of my life trying to make my own Black Drums. I'll never succeed, of course, and that's the best part.
 - Favourite thing to do at the moment: Make ridiculous sound improvs with voice, guitar, electric violin, theremin and synths via an eyewatering number of FX pedals. Hardware-only these days, and I'm so into it. Also playing with faulty scanners.
+
+Célune Gabriella ama Acheampong aka [X-cessive Lover - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+♡ How do you want people to address you? Célune or the nickname my sister gave me, Lules; she/they.
+♡ How are you feeling today? Romantic and mellow.
+♡ What course are you doing at UAL? BA Graphic Communication Design @ Central Saint Martins and CCI Diploma.
+♡ Favourite song at the moment? [Bunny Is A Rider](https://open.spotify.com/track/1rYABrDmfqVmJMwaNJBUUb?si=056bd71f76a746d4) by Caroline Polacheck.
+♡ Favourite book at the moment? Does fanfiction count...
+♡ Favourite artist at the moment: Simone Rocha; her SS22 collection is ['a “big old disturbed, beautiful lullaby”.'(https://www.vogue.co.uk/news/gallery/simone-rocha-ss22).
+♡ Favourite thing to do at the moment: Turning fantasies into reality.
