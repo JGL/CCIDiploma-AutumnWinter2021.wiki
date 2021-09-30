@@ -61,7 +61,8 @@ Connie Radford aka [Scratchin Pupil - via the Wu-Tang name generator that Donald
 - What course are you doing at UAL? BA Fine Art Painting @ Camberwell + CCI Diploma 
 - Favourite song at the moment? [uleum Mokyo](https://www.youtube.com/watch?v=p4za_XruKIw)
 - Favourite book at the moment? [Men With Out Women- Haruki Murakami, or any Murakami book](https://www.harukimurakami.com/book/men-without-women)
-- Favourite thing to do at the moment: Let someone else's friendly cat in through my window.
+- Favourite artist at the moment? [Rafik Anadol](https://refikanadol.com/works/quantummemories/) 
+- Favourite thing to do at the moment: Let someone else's cat in through my window.
 
 [James Gibbons-Macgregor](insta @james_gm_101) aka jgl aka cyber aka [Gentlemen Bastard  - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
