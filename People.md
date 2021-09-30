@@ -176,7 +176,7 @@ Caitriona aka Cat aka [Smilin� Desperado - via the Wu-Tang name generator (htt
 - Favourite thing to do at the moment: Trying out blender :) 
 
 
-Timeea aka [[The Arrogant Artist - via the Wu-Tang name generator]](https://www.mess.be/inickgenwuname.php)
+[Timeea](https://www.instagram.com/_timella/) aka [[The Arrogant Artist - via the Wu-Tang name generator]](https://www.mess.be/inickgenwuname.php)
 
 - How to you want people to address you? she/her
 - How are you feeling today? intrigued
