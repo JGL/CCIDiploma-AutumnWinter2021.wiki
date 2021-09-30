@@ -174,3 +174,14 @@ Caitriona aka Cat aka [Smilin� Desperado - via the Wu-Tang name generator (htt
 - Favourite song at the moment? Pedestrian by m1llionz
 - Favourite artist at the moment: Tigris https://www.tigris.li
 - Favourite thing to do at the moment: Trying out blender :) 
+
+
+Timeea aka [Arrogant Artist via the Wu-Tang name generator (https://www.mess.be/inickgenwuname.php)] 
+
+- How to you want people to address you? she/her
+- How are you feeling today? intrigued
+- What course are you doing at UAL? Illustration at Camberwell College of Arts
+- Favourite book at the moment? my Sudoku book 🥇 
+- Favourite song at the moment? Land of my dreams by Anna Domino
+- Favourite artist at the moment: Ema Gaspar @ema_b_g insta or @uou___cute
+- Favourite thing to do at the moment: Researching things that could inspire me
