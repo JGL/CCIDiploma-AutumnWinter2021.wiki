@@ -209,3 +209,15 @@ irenesuosalo](https://www.instagram.com/irenesuosalo/)
 - Favourite book at the moment? 
 - Favourite artist at the moment: 
 - Favourite thing to do at the moment: complain
+
+
+NEIL CHIKONO 
+
+- How to you want people to address you? NEIL, he/him
+- How are you feeling today? Animate 
+- What course are you doing at UAL? Fine Art 3D pathway at CSM
+- Favourite song at the moment? Trucks in Place Ludwig Göransson
+- Favourite book at the moment? Version Control by Dexter Palmer and The fourth dimension by Rudy Rucker 
+- Favourite artist at the moment: JG Ballard "Crashed Cars" 1970 https://www.bl.uk/collection-items/invitation-card-to-j-g-ballards-crashed-cars-exhibition-3-april-1970 
+- Favourite thing to do at the moment: my mind-palace 
+
