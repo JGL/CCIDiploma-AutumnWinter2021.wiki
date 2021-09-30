@@ -185,3 +185,15 @@ Caitriona aka Cat aka [Smilin� Desperado - via the Wu-Tang name generator (htt
 - Favourite song at the moment? [Land of my dreams by Anna Domino](https://www.youtube.com/watch?v=10h6FItf4bY&ab_channel=pezzipez)
 - Favourite artist at the moment:[Ema Gaspar](https://www.instagram.com/ema_b_g/)  insta or [uou cute](https://www.instagram.com/uou___cute/)
 - Favourite thing to do at the moment: Researching things that could inspire me
+
+
+[Max Owen](https://www.instagram.com/_maxwellowen_) aka [[Profound Masterming - via the Wu-Tang name generator]](https://www.mess.be/inickgenwuname.php)
+
+- How to you want people to address you? he/him
+- How are you feeling today? chilled
+- What course are you doing at UAL? User Experience Design at LCC
+- Favourite book at the moment? Haven't read something for a few months now to be honest :/ , but previously it was "Join the Future: Bleep Techno and the Birth of British Bass Music"
+- Favourite song at the moment? [Otaku - Percussion Obsession (Back to Basics Trucker Mix) [SOMA 006](https://www.youtube.com/watch?v=bVMABaQQXqE)
+- Favourite artist at the moment:[
+irenesuosalo](https://www.instagram.com/irenesuosalo/)
+- Favourite thing to do at the moment: Relax, Record shopping
