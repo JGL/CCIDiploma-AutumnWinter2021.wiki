@@ -198,3 +198,13 @@ Caitriona aka Cat aka [Smilin� Desperado - via the Wu-Tang name generator (htt
 - Favourite artist at the moment:[
 irenesuosalo](https://www.instagram.com/irenesuosalo/)
 - Favourite thing to do at the moment: Relax, Record shopping
+
+[Vanessa Atanes-Enepi](https://joelgethinlewis.com/) X-pert Killah [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Vanessa, she/her
+- How are you feeling today? okie 
+- What course are you doing at UAL? Graphic Communication Design at CSM
+- Favourite song at the moment? [A.G Cook Being Harsh](https://bleep.com/release/245260-nathan-fake-sandstone?lang=en)
+- Favourite book at the moment? 
+- Favourite artist at the moment: 
+- Favourite thing to do at the moment: complain
