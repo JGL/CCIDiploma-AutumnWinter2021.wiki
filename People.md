@@ -183,5 +183,5 @@ Timeea aka [Arrogant Artist via the Wu-Tang name generator (https://www.mess.be/
 - What course are you doing at UAL? Illustration at Camberwell College of Arts
 - Favourite book at the moment? my Sudoku book 🥇 
 - Favourite song at the moment? Land of my dreams by Anna Domino
-- Favourite artist at the moment: Ema Gaspar  insta or @uou___cute
+- Favourite artist at the moment:[Ema Gaspar](https://www.instagram.com/ema_b_g/)  insta or @uou___cute
 - Favourite thing to do at the moment: Researching things that could inspire me
