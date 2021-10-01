@@ -251,10 +251,10 @@ Beatrice Bredikyte aka [Lord Unhinged](https://www.mess.be/inickgenwuname.php) M
 
 Hi, guys. My name is Tingting Peng, you can call me either Annie or Tingting. My Instagram username is "anne.0_0_.". I am only able to do online classes at home at the moment but I would really like to meet up with you all. Hopefully, it will be an enjoyable learning process.
 
--How to you want people to address you? Anne or Tingting her/she
--How are you feeling today? Happy and excited. 😆 
--What course are you doing at UAL? A student of the Diploma in Creative Computing at the School of Creative Computing.
--Favourite song at the moment? Black Sheep of Gin Wigmore🎵
--Favourite book at the moment? I've really enjoyed Anne of Green Gables recently (a heartwarming book🌞).  
--Favourite artist at the moment: Ai Weiwei
--Favourite thing to do at the moment: Take a stroll along the river🌊 in the evening and enjoy the breeze🌪 and the sound⚡️ of the water.
+* How to you want people to address you? Anne or Tingting her/she
+* How are you feeling today? Happy and excited. 😆 
+* What course are you doing at UAL? A student of the Diploma in Creative Computing at the School of Creative Computing.
+* Favourite song at the moment? Black Sheep of Gin Wigmore🎵
+* Favourite book at the moment? I've really enjoyed Anne of Green Gables recently (a heartwarming book🌞).  
+* Favourite artist at the moment: Ai Weiwei
+* Favourite thing to do at the moment: Take a stroll along the river🌊 in the evening and enjoy the breeze🌪 and the sound⚡️ of the water.
