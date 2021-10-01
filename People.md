@@ -269,3 +269,13 @@ LALMA TAKOOR AKA THUG REPUTABLE.
 - Favourite artist at the moment: Patricia Piccinini
 - Favourite thing to do at the moment: read.
 
+Lucien Sylvester 
+
+- How to you want people to address you? Lucien he/him
+- How are you feeling today? Content 
+- What course are you doing at UAL? Fine Art at Camberwell
+- Favourite book at the moment? Morvern Callar by Alan Warner
+- Favourite song at the moment? Spanish joint - D'Angelo
+- Favourite artist at the moment: Paul Thek
+
+
