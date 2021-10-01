@@ -259,9 +259,9 @@ Hi, guys. My name is Tingting Peng, you can call me either Annie or Tingting. My
 * Favourite artist at the moment: Ai Weiwei
 * Favourite thing to do at the moment: Take a stroll along the river🌊 in the evening and enjoy the breeze🌪 and the sound⚡️ of the water.
 
-LALMA TAKOOR AKA REPUTABLE THUG. 
+LALMA TAKOOR AKA THUG REPUTABLE. 
 
-- How to you want people to address you? Lalma
+- How to you want people to address you? Thug Reputable 
 - How are you feeling today? Ecstatic 
 - What course are you doing at UAL? User Experience Design at LCC
 - Favourite book at the moment? Lullaby by Leila Slimani
