@@ -221,12 +221,12 @@ NEIL CHIKONO
 - Favourite artist at the moment: JG Ballard "Crashed Cars" 1970 https://www.bl.uk/collection-items/invitation-card-to-j-g-ballards-crashed-cars-exhibition-3-april-1970 
 - Favourite thing to do at the moment: my mind-palace 
 
-Beatrice Bredikyte aka Lord Unhinged My Instagram username is @stebuklingabite3 which translated from Lithuanian language means "the miraculous bee". This is because my Family and closest friends call me "Bite" which stands for "Bee" in English. I hope that makes sense, my English skills are weird. :-)
+Beatrice Bredikyte aka [Lord Unhinged](https://www.mess.be/inickgenwuname.php) My Instagram username is @stebuklingabite3 which translated from Lithuanian language means "the miraculous bee". This is because my Family and closest friends call me "Bite" which stands for "Bee" in English. I hope that makes sense, my English skills are weird. :-)
 
-How do you want people to address you? Beatrice, she/her
-How are you feeling today? positively nervous, kind and grateful ;-)
-What course are you doing at UAL? I am studying Fashion Imaging and Illustration at LCF but I wouldn't say that my practice is very directly linked to fashion.
-Favourite song at the moment? Eros Never Stops Dreaming by Richard Horowitz
-Favourite book at the moment? Surpisingly Jane Eyre by Charlotte Brontëthat I read this Summer
-Favourite artist at the moment: That's a very difficult question as I don't usually have a favourite! At the moment, I am very fond of children's arts and crafts projects. Also natural DIY tutorials on youtube. One of my favourite DIY videos of all time would be this one Quick and Easy Blackberry Bramble Basket
-Favourite thing to do at the moment: I can't choose one. Next week I'm moving back to UK from my home country Lithuania, so I am enjoying warm conversations with my beloved people around me that I care about so much, I also somehow very much enjoy to organize and make lists of things I need to do before my journey. It keeps me balanced and acts as a meditation in a way. :-)
+* How do you want people to address you? Beatrice, she/her
+* How are you feeling today? positively nervous, kind and grateful ;-)
+* What course are you doing at UAL? I am studying Fashion Imaging and Illustration at LCF but I wouldn't say that my practice is very directly linked to fashion.
+* Favourite song at the moment? [Eros Never Stops Dreaming by Richard Horowitz](https://open.spotify.com/track/5txokugONlJoQvRtEjyJDW?si=4f548f7b439b4219)
+* Favourite book at the moment? Surpisingly [Jane Eyre by Charlotte Brontë](https://en.wikipedia.org/wiki/Jane_Eyre) that I read this Summer
+* Favourite artist at the moment: That's a very difficult question as I don't usually have a favourite! At the moment, I am very fond of children's arts and crafts projects. Also natural DIY tutorials on youtube. One of my favourite DIY videos of all time would be this one [Quick and Easy Blackberry Bramble Basket](https://youtu.be/mpF9Wu8IuZc)
+* Favourite thing to do at the moment: I can't choose one. Next week I'm moving back to UK from my home country Lithuania, so I am enjoying warm conversations with my beloved people around me that I care about so much, I also somehow very much enjoy to organize and make lists of things I need to do before my journey. It keeps me balanced and acts as a meditation in a way. :-)
