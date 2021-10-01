@@ -266,6 +266,6 @@ LALMA TAKOOR AKA THUG REPUTABLE.
 - What course are you doing at UAL? User Experience Design at LCC
 - Favourite book at the moment? Lullaby by Leila Slimani
 - Favourite song at the moment? Out Getting Ribs Live version 
-- Favourite artist at the moment: Gorillaz
+- Favourite artist at the moment: Patricia Piccinini
 - Favourite thing to do at the moment: read.
 
