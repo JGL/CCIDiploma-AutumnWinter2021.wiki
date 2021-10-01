@@ -261,7 +261,7 @@ Hi, guys. My name is Tingting Peng, you can call me either Annie or Tingting. My
 
 LALMA TAKOOR AKA THUG REPUTABLE. 
 
-- How to you want people to address you? Thug Reputable 
+- How to you want people to address you? Thug Reputable she/her
 - How are you feeling today? Ecstatic 
 - What course are you doing at UAL? User Experience Design at LCC
 - Favourite book at the moment? Lullaby by Leila Slimani
