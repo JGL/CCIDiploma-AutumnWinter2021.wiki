@@ -258,3 +258,14 @@ Hi, guys. My name is Tingting Peng, you can call me either Annie or Tingting. My
 * Favourite book at the moment? I've really enjoyed Anne of Green Gables recently (a heartwarming book🌞).  
 * Favourite artist at the moment: Ai Weiwei
 * Favourite thing to do at the moment: Take a stroll along the river🌊 in the evening and enjoy the breeze🌪 and the sound⚡️ of the water.
+
+LALMA TAKOOR AKA REPUTABLE THUG. 
+
+- How to you want people to address you? Lalma
+- How are you feeling today? Ecstatic 
+- What course are you doing at UAL? User Experience Design at LCC
+- Favourite book at the moment? Lullaby by Leila Slimani
+- Favourite song at the moment? Out Getting Ribs Live version 
+- Favourite artist at the moment: Gorillaz
+- Favourite thing to do at the moment: read.
+
