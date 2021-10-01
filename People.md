@@ -230,3 +230,13 @@ Beatrice Bredikyte aka [Lord Unhinged](https://www.mess.be/inickgenwuname.php) M
 * Favourite book at the moment? Surpisingly [Jane Eyre by Charlotte Brontë](https://en.wikipedia.org/wiki/Jane_Eyre) that I read this Summer
 * Favourite artist at the moment: That's a very difficult question as I don't usually have a favourite! At the moment, I am very fond of children's arts and crafts projects. Also natural DIY tutorials on youtube. One of my favourite DIY videos of all time would be this one [Quick and Easy Blackberry Bramble Basket](https://youtu.be/mpF9Wu8IuZc)
 * Favourite thing to do at the moment: I can't choose one. Next week I'm moving back to UK from my home country Lithuania, so I am enjoying warm conversations with my beloved people around me that I care about so much, I also somehow very much enjoy to organize and make lists of things I need to do before my journey. It keeps me balanced and acts as a meditation in a way. :-)
+
+Hi, guys. My name is Tingting Peng, you can call me either Annie or Tingting. My Instagram username is "anne.0_0_.". I am only able to do online classes at home at the moment but I would really like to meet up with you all. Hopefully, it will be an enjoyable learning process.
+
+-How to you want people to address you? Anne or Tingting her/she
+-How are you feeling today? Happy and excited. 😆 
+-What course are you doing at UAL? A student of the Diploma in Creative Computing at the School of Creative Computing.
+-Favourite song at the moment? Black Sheep of Gin Wigmore🎵
+-Favourite book at the moment? I've really enjoyed Anne of Green Gables recently (a heartwarming book🌞).  
+-Favourite artist at the moment: Ai Weiwei
+-Favourite thing to do at the moment: Take a stroll along the river🌊 in the evening and enjoy the breeze🌪 and the sound⚡️ of the water.
