@@ -278,4 +278,12 @@ Lucien Sylvester
 - Favourite song at the moment? Spanish joint - D'Angelo
 - Favourite artist at the moment: Paul Thek
 
+Max Hilder aka [Mad Samurai - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
+- How do you want people to address you? Max, he/him
+- How are you feeling today? Great
+- What course are you doing at UAL? BA Graphics at Camberwell
+- Favourite song at the moment? La femme d’argent by Air
+- Favourite book at the moment? I’m currently reading The Decent of Man by Grayson Perry, which has been very interesting so far
+- Favourite artist at the moment: Anja Kaiser and Samuli Saarinen
+- Favourite thing to do at the moment: I would say skating and chess, but I’ve recently started cycling more which has been fun, as well as having a go at tennis.
