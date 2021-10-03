@@ -287,3 +287,13 @@ Max Hilder aka [Mad Samurai - via the Wu-Tang name generator that Donald Glove
 - Favourite book at the moment? I’m currently reading The Decent of Man by Grayson Perry, which has been very interesting so far
 - Favourite artist at the moment: Anja Kaiser and Samuli Saarinen
 - Favourite thing to do at the moment: I would say skating and chess, but I’ve recently started cycling more which has been fun, as well as having a go at tennis.
+
+Zahra Massey aka "Quiet Knight" [Instagram](https://www.instagram.com/zahramasseyart/)
+
+- How to you want people to address you? Zahra, She/her
+- How are you feeling today? Relaxed
+- What course are you doing at UAL? I am doing BA Fine Art: Painting at Camberwell
+- Favourite song at the moment? [Pulse - Showdown 1985](https://www.youtube.com/watch?v=S_aDqI6gXy0&list=LL&index=5&ab_channel=FuNkyTuTu691)
+- Favourite book at the moment? [I Who Have Never Known Men - Jacqueline Harpman](https://en.wikipedia.org/wiki/I_Who_Have_Never_Known_Men)
+- Favourite artist at the moment: [Camille Henrot](https://en.wikipedia.org/wiki/Camille_Henrot)
+- Favourite thing to do at the moment: Gardening, painting and video games 
