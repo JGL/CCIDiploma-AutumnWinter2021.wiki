@@ -336,3 +336,14 @@ Callum Beale aka [Bittah Asassin - via the Wu-Tang name generator that Donald Gl
 - Favourite book at the moment? [Nineteen Eighty-Four, George Orwell](https://en.wikipedia.org/wiki/Nineteen_Eighty-Four)
 - Favourite artist at the moment: [Ryoji Ikeda](https://www.ryojiikeda.com/)
 - Favourite thing to do at the moment: Finding new music
+
+Rosa Gamsu 
+(https://rmgamsu.wixsite.com/) 
+(https://www.instagram.com/rosagamsuu/) 
+- How do you want people to address you? Rosa/Roz She/Her 
+- How are you feeling today? so so 
+- What course are you doing at UAL? BA Illustration Camberwell 
+- Favourite song at the moment?(https://www.youtube.com/watch?v=KVjFwF0YU7U&ab_channel=DeadKennedys-Topic)
+- Favourite book at the moment? (https://www.goodreads.com/user/show/37500380-rosa)
+- Favourite artist at the moment? (https://www.dazeddigital.com/fashion/article/21774/1/john-sutcliffe-rubber-johnny)
+- Favourite thing to do atm? crochet and cook :-)
