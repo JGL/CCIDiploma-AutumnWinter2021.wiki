@@ -297,3 +297,13 @@ Max Hilder aka [Mad Samurai - via the Wu-Tang name generator that Donald Glove
 - Favourite book at the moment? [I Who Have Never Known Men - Jacqueline Harpman](https://en.wikipedia.org/wiki/I_Who_Have_Never_Known_Men)
 - Favourite artist at the moment: [Luc Tuymans](https://www.tate.org.uk/art/artists/luc-tuymans-2612)
 - Favourite thing to do at the moment: Gardening, painting and video games 
+
+Ophelie Selz aka Lucky Pupil
+
+   * How to you want people to address you? Ophelie, She/Her
+   * How are you feeling today? Full of curiosity
+   * What course are you doing at UAL? BA Fine Art Photography with Creative Computing at Camberwell College of Art
+   * Favourite song at the moment? 10 Years Ago, by FKJ
+   * Favourite book at the moment? Les Roses d'Atacama, by Luis Sepúlveda
+   * Favourite artist at the moment: George Nuku
+   * Favourite thing to do at the moment: Hiking
