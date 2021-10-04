@@ -124,7 +124,7 @@ Gil Sherman
 
 - How do you want people to address you? Gil, he/him
 - How are you feeling today? Ready
-- What course are you doing at UAL? BA Fine Art at CSM (3D Pathway)
+- What course are you doing at UAL? BA Fine Art at Central Saint Martins (3D Pathway)
 - Favourite song at the moment? Sugar Water by Cibbo Matto, or anything by Stereolab
 - Favourite book at the moment? Tie between Snow Crash by Neal Stephenson, Murakami's 1Q84 and Dune by Frank Herbert
 - Favourite artist at the moment? Michael Lau 
