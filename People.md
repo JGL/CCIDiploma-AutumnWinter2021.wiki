@@ -8,6 +8,15 @@
 - Favourite artist at the moment: [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
 
+Thom Deane / thommy (thomdeaneonlineportfolio.com / @thom.deane)
+
+How to you want people to address you? Thom, they/them
+How are you feeling today? Benevolent
+What course are you doing at UAL? BA Fine Art: Painting (now with CC)
+Favourite song at the moment? Little by Little - Radiohead / With an Addict - Against All Logic
+Favourite book at the moment? Estates - Lynsey Hanley
+Favourite artist at the moment: Sigmar Polke
+
 Beth Seeboo aka shrieken ninja by Wu-Tang aka Beth S'booooooooo.
 
 How to you want people to address you? Beth, she/her
