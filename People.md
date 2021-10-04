@@ -130,6 +130,16 @@ Célune Gabriella ama Acheampong aka [X-cessive Lover - via the Wu-Tang name gen
 - Favourite artist at the moment: Simone Rocha; her SS22 collection is ['a “big old disturbed, beautiful lullaby”.'](https://www.vogue.co.uk/news/gallery/simone-rocha-ss22)
 - Favourite thing to do at the moment: Turning my fantasies into reality.
 
+Gil Sherman 
+
+- How do you want people to address you? Gil, he/him
+- How are you feeling today? Ready
+- What course are you doing at UAL? BA Fine Art (3D Pathway)
+- Favourite song at the moment? Sugar Water by Cibbo Matto, or anything by Stereolab
+- Favourite book at the moment? Three-way tie between Snow Crash by Neal Stephenson, Murakami's 1Q84 and Dune by Frank Herbert
+- Favourite artist at the moment? Michael Lau 
+- Favourite thing to do at the moment? Drafting character designs
+
 April Chu
 
 - How do you want people to address you? April, she/her
