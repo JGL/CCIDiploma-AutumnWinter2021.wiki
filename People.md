@@ -86,7 +86,7 @@ Connie Radford aka [Scratchin Pupil - via the Wu-Tang name generator that Donald
 - How to you want people to address you? Connie, she/her
 - How are you feeling today? Happy to be here
 - What course are you doing at UAL? BA Fine Art Painting @ Camberwell + CCI Diploma 
-- Favourite song at the moment? [uleum Mokyo](https://www.youtube.com/watch?v=p4za_XruKIw)
+- Favourite song at the moment? Dawn Chorus Thom Yorke
 - Favourite book at the moment? [Men With Out Women- Haruki Murakami, or any Murakami book](https://www.harukimurakami.com/book/men-without-women)
 - Favourite artist at the moment? [Rafik Anadol](https://refikanadol.com/works/quantummemories/) 
 - Favourite thing to do at the moment: Let someone else's cat in through my window.
