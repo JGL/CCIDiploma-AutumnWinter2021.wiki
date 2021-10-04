@@ -9,9 +9,9 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 1. 1030-1050: Alex-Vasile Pavelescu
 7. 1430-1450: Vanessa Atanes-Enepi
-2. 1500-1520: Beatrice Bredikyte - rescheduled to day after at 1530
+2. 1500-1520: Beatrice Bredikyte - rescheduled to Tuesday 5th October at 1530
 3. 1530-1550: Isabella Bassi
-4. 1600-1620: Callume Beale
+4. 1600-1620: Callume Beale - rescheduled to Friday 8th October at 1000
 5. 1630-1650: Maria Bernal Abracos
 6. 1700-1720: Zachary Berry
 7. 1730-1750: Timeea Bolobita
