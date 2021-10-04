@@ -326,3 +326,13 @@ Ophelie Selz aka Lucky Pupil
    * Favourite book at the moment? Les Roses d'Atacama, by Luis Sepúlveda
    * Favourite artist at the moment: George Nuku
    * Favourite thing to do at the moment: Hiking
+
+Callum Beale aka [Bittah Asassin - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php). 
+
+- How to you want people to address you? Callum/Cal, he/him
+- How are you feeling today? Eager to get busy
+- What course are you doing at UAL? BA Graphics at Camberwell
+- Favourite song at the moment? [Alberto Balsalm—Aphex Twin](https://open.spotify.com/track/4IhWnNyc7zKYc6by5EJFzp?autoplay=true)
+- Favourite book at the moment? [Nineteen Eighty-Four, George Orwell](https://en.wikipedia.org/wiki/Nineteen_Eighty-Four)
+- Favourite artist at the moment: [Ryoji Ikeda](https://www.ryojiikeda.com/)
+- Favourite thing to do at the moment: Finding new music
