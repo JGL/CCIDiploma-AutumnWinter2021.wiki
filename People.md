@@ -8,7 +8,8 @@
 - Favourite artist at the moment: [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
 
-[Vincenzo Ottino](https://vincenzoottino.hotglue.me/) aka Drunken Criminal via the Wu-Tang name generator (ironical for nondrinker, isn't it?)
+
+[Vincenzo Ottino](https://vincenzoottino.hotglue.me/) aka Drunken Criminal via the Wu-Tang name generator (ironical for a nondrinker, isn't it?)
 - How to you want people to address you? Vincenzo (pronounced as vin·chen·zow) but also Vincent or Vince works too, he/they
 - How are you feeling today? Feeling curious and ready to explore!
 - What course are you doing at UAL? I'm a BA student of Fine Art, in the Sculpture department
