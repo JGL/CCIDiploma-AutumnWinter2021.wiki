@@ -120,6 +120,16 @@ Constance Balaam <3
 - Favourite artist at the moment: So, so, so many. Always. But I'm going to say [Terence Koh](https://en.wikipedia.org/wiki/Terence_Koh), because his 2004 work [These Decades That We Never Sleep, Black Drums](https://www.saatchigallery.com/artist/terence_koh_new) is that one artwork above all that I wish, wish, wish I would've made, and I will spend the rest of my life trying to make my own Black Drums. I'll never succeed, of course, and that's the best part.
 - Favourite thing to do at the moment: Make ridiculous sound improvs with voice, guitar, electric violin, theremin and synths via an eyewatering number of FX pedals. Hardware-only these days, and I'm so into it. Also playing with faulty scanners.
 
+Gil Sherman 
+
+- How do you want people to address you? Gil, he/him
+- How are you feeling today? Ready
+- What course are you doing at UAL? BA Fine Art (3D Pathway)
+- Favourite song at the moment? Sugar Water by Cibbo Matto, or anything by Stereolab
+- Favourite book at the moment? Tie between Snow Crash by Neal Stephenson, Murakami's 1Q84 and Dune by Frank Herbert
+- Favourite artist at the moment? Michael Lau 
+- Favourite thing to do at the moment? Drawing people
+
 Célune Gabriella ama Acheampong aka [X-cessive Lover - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How do you want people to address you? Célune, or the nickname my sister gave me, Lules; she/her, they/them.
@@ -129,16 +139,6 @@ Célune Gabriella ama Acheampong aka [X-cessive Lover - via the Wu-Tang name gen
 - Favourite book at the moment? Does fanfiction count...
 - Favourite artist at the moment: Simone Rocha; her SS22 collection is ['a “big old disturbed, beautiful lullaby”.'](https://www.vogue.co.uk/news/gallery/simone-rocha-ss22)
 - Favourite thing to do at the moment: Turning my fantasies into reality.
-
-Gil Sherman 
-
-- How do you want people to address you? Gil, he/him
-- How are you feeling today? Ready
-- What course are you doing at UAL? BA Fine Art (3D Pathway)
-- Favourite song at the moment? Sugar Water by Cibbo Matto, or anything by Stereolab
-- Favourite book at the moment? Three-way tie between Snow Crash by Neal Stephenson, Murakami's 1Q84 and Dune by Frank Herbert
-- Favourite artist at the moment? Michael Lau 
-- Favourite thing to do at the moment? Drafting character designs
 
 April Chu
 
