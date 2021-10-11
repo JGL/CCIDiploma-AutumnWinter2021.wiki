@@ -20,12 +20,12 @@
 
 Thom Deane / thommy / [thomdeaneonlineportfolio.com] / (@thom.deane)
 
-How to you want people to address you? Thom, they/them
-How are you feeling today? Benevolent
-What course are you doing at UAL? BA Fine Art: Painting (now with CC)
-Favourite song at the moment? Little by Little - Radiohead / With an Addict - Against All Logic
-Favourite book at the moment? Estates - Lynsey Hanley
-Favourite artist at the moment: Sigmar Polke
+- How to you want people to address you? Thom, they/them
+- How are you feeling today? Benevolent
+- What course are you doing at UAL? BA Fine Art: Painting (now with CC)
+- Favourite song at the moment? Little by Little - Radiohead / With an Addict - Against All Logic
+- Favourite book at the moment? Estates - Lynsey Hanley
+- Favourite artist at the moment: Sigmar Polke
 
 Beth Seeboo aka shrieken ninja by Wu-Tang aka Beth S'booooooooo.
 
