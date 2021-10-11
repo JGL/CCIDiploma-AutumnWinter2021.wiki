@@ -375,3 +375,19 @@ Naomi-liu
 - Favourite thing to do at the moment: 
   To visit the university , walk around outside and join the class in person.Because i have been quarantineed for several days and 
   it’s really exhausted.
+
+"Mellon" -the OG G
+- How to you want people to address you? 
+Jack, he/she
+- How are you feeling today? 
+Pumped (I feel I'm on the right track)
+- What course are you doing at UAL? 
+I am a contemporary theatre at Wimbledon Collage of Arts (what do you mean you've seen all the campuses except WCA :0)
+- Favourite song at the moment? 
+[Wallflower by Peter Gabriel](https://www.youtube.com/watch?v=81NIqD5Oa-g&list=PL0RNmJPHxmg8Gn0ol0XUsJwKJMDdnD_vn&index=7) -this question was so not fair, music might just be my favourite thing ever, I'm made of music. Already Ive changed my mind to Forrest Swords - Crow
+- Favourite book at the moment? 
+[My favourite book is always the one I'm currently reading but for the moment Epitaph of A Small Winner by Joaquim Maria Machado de Assis and Steppenwolf by Herman Hesse are battling it out.  
+- Favourite artist at the moment: 
+https://www.youtube.com/watch?v=0F7XBwFwA-M (this piece of art)
+- Favourite thing to do at the moment: 
+I have a huge fear of the unknown so I feel I have to confront things I'm scared of, this summer that was meeting lots of new friends and people on a friend app called Bumble. I'm also stupid and like climbing on things I shouldn't or simply being on the otherside of the railings.  
