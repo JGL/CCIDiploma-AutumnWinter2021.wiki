@@ -5,21 +5,6 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 2 - Monday 11th October 2021 (week 41 of 52)
-
-1. 1030-1050: Celune Acheampong
-2. 1100-1120: Thomas Barling Gasson
-3. 1130-1150: Huda Caglayan
-4. 1200-1220: Jack Michael Carr
-5. 1230-1250: Neil Chikono
-6. 1400-1420: Roberto Chiurazzi
-7. 1430-1450: Thomas Deane
-8. 1500-1520: Antonia Del Ens
-9. 1530-1550: Lenka Della-Porta
-10. 1600-1620: Kate Fisher
-11. 1630-1650: Alice Deptiva
-12. 1700-1720: Bertie Garnett
-
 ## Week 3 - Monday 18th October 2021 (week 42 of 52)
 
 1. 1030-1050: TBC
@@ -154,3 +139,18 @@ Old tutorials:
 5. 1630-1650: Maria Bernal Abracos
 6. 1700-1720: Zachary Berry
 7. 1730-1750: Timeea Bolobita
+
+## Week 2 - Monday 11th October 2021 (week 41 of 52)
+
+1. 1030-1050: Celune Acheampong
+2. 1100-1120: Thomas Barling Gasson
+3. 1130-1150: Huda Caglayan
+4. 1200-1220: Jack Michael Carr
+5. 1230-1250: Neil Chikono
+6. 1400-1420: Roberto Chiurazzi
+7. 1430-1450: Thomas Deane
+8. 1500-1520: Antonia Del Ens
+9. 1530-1550: Lenka Della-Porta
+10. 1600-1620: Kate Fisher
+11. 1630-1650: Alice Deptiva
+12. 1700-1720: Bertie Garnett
