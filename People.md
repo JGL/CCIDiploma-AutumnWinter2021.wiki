@@ -160,7 +160,7 @@ April Chu
 - Favourite artist at the moment: [Jirka Skála](https://gettoworkjirka.cz/), "Helvetica Concentrated" is cool
 - Favourite thing to do at the moment: just moved to london so i've been walking everywhere instead of taking transport
 
-Kate Fisher 
+Kate Fisher aka Tuff Commander
 
 - How to you want people to address you? Kate, she/her
 - How are you feeling today? Better
