@@ -52,7 +52,7 @@ Lauren Gray aka Fearless Demon<3 - via the Wu-Tang name generator.
 - How are you feeling today? Late 
 - What course are you doing at UAL? Fine art @ CSM (3D pathway)
 - Favourite song at the moment? It literally changes every day but rn probs Banana clip by Namasenda 
-- Favourite book at the moment? Currently reading Kill All Normies !! very interesting...
+- Favourite book at the moment? Currently reading Kill All Normies by Angela Nagle !! very interesting...
 - Favourite artist at the moment: Feeling kinda disconnected from the art world atm but Ryoji Ikea’s exhibition was siiiick 
 - Favourite thing to do at the moment: definitely re-watch my favourite childhood shows n movies 
 
