@@ -47,6 +47,15 @@ Website here if you wannnnnna look - https://bethanyseeboo.carbonmade.com/
 - Favourite artist at the moment: [Haroon Mirza](https://www.lissongallery.com/artists/haroon-mirza) 
 - Favourite thing to do at the moment: Gaming! I recently got myself a gaming PC so I am exploring a bunch of new games, getting carried away in the virtual world. I also play a lot of football when the weather allows me to do so :)
 
+Lauren Gray aka Fearless Demon<3 - via the Wu-Tang name generator.
+- How do you want people to address you? Lauren, she/her
+- How are you feeling today? Late 
+- What course are you doing at UAL? Fine art @ CSM (3D pathway)
+- Favourite song at the moment? It literally changes every day but rn probs Banana clip by Namasenda 
+- Favourite book at the moment? Currently reading Kill All Normies !! very interesting...
+- Favourite artist at the moment: Feeling kinda disconnected from the art world atm but Ryoji Ikea’s exhibition was siiiick 
+- Favourite thing to do at the moment: definitely re-watch my favourite childhood shows n movies 
+
 [Vlad Bălan](https://www.instagram.com/vlad__balan/) aka [Tuff Conqueror - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Vlad, he/him
