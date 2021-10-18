@@ -443,9 +443,10 @@ I have a huge fear of the unknown so I feel I have to confront things I'm scared
 [Ronnie Longfellow]
 some stupid films I've made: https://www.youtube.com/user/teronnie/
 my instagram is @ronfellow
+my elite wu tang name is "stylist slashing"
 
 - How to you want people to address you?
-  _Ronnie_
+  _Ronnie he/him_
 - How are you feeling today?
   _Great :^)_
 - What course are you doing at UAL?
@@ -457,5 +458,5 @@ my instagram is @ronfellow
 - Favourite artist at the moment
   _Braulio Amado (check him out on instagram he's great)_
 - Favourite thing to do at the moment
-  _doing a lot of music stuff right now_
+  _very busy but enjoying doing a lot of music stuff right now_
 
