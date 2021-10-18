@@ -405,10 +405,10 @@ I have a huge fear of the unknown so I feel I have to confront things I'm scared
 
 [Dolly Swann](https://dollydot.cargo.site) aka [Wacko Specialist via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
 
-How to you want people to address you? Dolly/Dolores she/her
-How are you feeling today? coffee'd
-What course are you doing at UAL? BA Graphic Communication Design at Central Saint Martins
-Favourite song at the moment? For You - Laura Marling
-Favourite book at the moment? The Book fo Trespass - Nick Hayes
-Favourite artist at the moment: Alex Webb & Rebecca Norris Webb
-Favourite thing to do at the moment: sketchbooking, trying not to think about skating
+ - How to you want people to address you? Dolly/Dolores she/her
+ - How are you feeling today? coffee'd
+ - What course are you doing at UAL? BA Graphic Communication Design at Central Saint Martins
+ - Favourite song at the moment? For You - Laura Marling
+ - Favourite book at the moment? The Book fo Trespass - Nick Hayes
+ - Favourite artist at the moment: Alex Webb & Rebecca Norris Webb
+ - Favourite thing to do at the moment: sketchbooking, trying not to think about skating
