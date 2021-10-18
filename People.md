@@ -402,3 +402,13 @@ I have a huge fear of the unknown so I feel I have to confront things I'm scared
 - Favourite book at the moment? [Life for Sale by Yukio Mishima](https://www.goodreads.com/book/show/43685241-life-for-sale) OR [Crying in H Mart](https://www.goodreads.com/book/show/54814676-crying-in-h-mart)
 - Favourite artist at the moment: [Miki Kim](https://www.wwkimmiki.com/26)
 - Favourite thing to do at the moment: Probably just keeping busy, I love cleaning I find it very therapeutic
+
+[Dolly Swann](https://dollydot.cargo.site) aka [Wacko Specialist via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+
+How to you want people to address you? Dolly/Dolores she/her
+How are you feeling today? coffee'd
+What course are you doing at UAL? BA Graphic Communication Design at Central Saint Martins
+Favourite song at the moment? For You - Laura Marling
+Favourite book at the moment? The Book fo Trespass - Nick Hayes
+Favourite artist at the moment: Alex Webb & Rebecca Norris Webb
+Favourite thing to do at the moment: sketchbooking, trying not to think about skating
