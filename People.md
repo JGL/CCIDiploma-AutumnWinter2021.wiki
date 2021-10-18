@@ -439,3 +439,23 @@ I have a huge fear of the unknown so I feel I have to confront things I'm scared
  - Favourite book at the moment? [Do No Harm by Henry Marsh](https://www.goodreads.com/book/show/21086818-do-no-harm)
  - Favourite artist at the moment? [Oliver Pearce](https://www.oliver-pearce.com/)
  - Favourite thing to do at the moment: experimental cooking
+
+[Ronnie Longfellow]
+some stupid films I've made: https://www.youtube.com/user/teronnie/about
+my instagram is @ronfellow
+
+- How to you want people to address you?
+  _Ronnie_
+- How are you feeling today?
+  _Great_ :^)
+- What course are you doing at UAL?
+  _Animation_
+- Favourite song at the moment?
+  _The only fools and horses theme song_
+- Favourite book at the moment?
+  _Hitchhiker's guide to the galaxy_
+- Favourite artist at the moment
+  _Braulio Amado_ (check him out on instagram he's great)
+- Favourite thing to do at the moment
+  _doing a lot of music stuff right now_
+
