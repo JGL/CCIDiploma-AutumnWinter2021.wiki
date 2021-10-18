@@ -422,3 +422,11 @@ I have a huge fear of the unknown so I feel I have to confront things I'm scared
  - Favourite book at the moment? The Book fo Trespass - Nick Hayes
  - Favourite artist at the moment: Alex Webb & Rebecca Norris Webb
  - Favourite thing to do at the moment: sketchbooking, trying not to think about skating
+
+[Faye Matloud](https://www.instagram.com/intro_jam/) aka [Irate Desperado via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+ - How to you want people to address you? Faye, she/her How are you feeling today? a little bit run down :( got the cold
+ - What course are you doing at UAL? The fine art BA at CSM with a CCI Diploma
+ - Favourite song at the moment? [White Winter Hymnal](https://www.youtube.com/watch?v=DrQRS40OKNE) 
+ - Favourite book at the moment? [Do No Harm by Henry Marsh](https://www.goodreads.com/book/show/21086818-do-no-harm)
+ - Favourite artist at the moment? [Oliver Pearce](https://www.oliver-pearce.com/)
+ - Favourite thing to do at the moment: experimental cooking
