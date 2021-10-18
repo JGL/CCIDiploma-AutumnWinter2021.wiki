@@ -393,10 +393,12 @@ https://www.youtube.com/watch?v=0F7XBwFwA-M (this piece of art)
 - Favourite thing to do at the moment: 
 I have a huge fear of the unknown so I feel I have to confront things I'm scared of, this summer that was meeting lots of new friends and people on a friend app called Bumble. I'm also stupid and like climbing on things I shouldn't or simply being on the otherside of the railings.  
 
-How to you want people to address you? Lenka, she/her
-How are you feeling today? Tired! I blame the cold weather
-What course are you doing at UAL? BA Illustration but will return on my fourth year after CCI
-Favourite song at the moment? Living Like this by Vibe Chemistry
-Favourite book at the moment? Life for Sale by Yukio Mishima OR Crying in H Mart by Michelle Zauner
-Favourite artist at the moment: Miki Kim
-Favourite thing to do at the moment: Probably just keeping busy, I love cleaning I find it very therapeutic 
+[Lenka Della-Porta](https://lenkadellaporta.com/) aka jgl aka cyber aka [Profound Demon - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Lenka, she/her
+- How are you feeling today? Tired! I blame the cold weather
+- What course are you doing at UAL?  BA Illustration at Camberwell, but will return on my fourth year after CCI
+- Favourite song at the moment? [Living Like this by Vibe Chemistry](https://www.youtube.com/watch?v=XcZ4qQ-MD1I)
+- Favourite book at the moment? [Life for Sale by Yukio Mishima](https://www.goodreads.com/book/show/43685241-life-for-sale) OR [Crying in H Mart](https://www.goodreads.com/book/show/54814676-crying-in-h-mart)
+- Favourite artist at the moment: [Miki Kim](https://www.wwkimmiki.com/26)
+- Favourite thing to do at the moment: Probably just keeping busy, I love cleaning I find it very therapeutic
