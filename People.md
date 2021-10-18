@@ -441,7 +441,7 @@ I have a huge fear of the unknown so I feel I have to confront things I'm scared
  - Favourite thing to do at the moment: experimental cooking
 
 [Ronnie Longfellow]
-some stupid films I've made: https://www.youtube.com/user/teronnie/about
+some stupid films I've made: https://www.youtube.com/user/teronnie/
 my instagram is @ronfellow
 
 - How to you want people to address you?
