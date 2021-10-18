@@ -9,6 +9,16 @@
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
 
 
+[Megan Kennealy] aka Pesty Assassin - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you?  Megan they/she
+- How are you feeling today? Chill
+- What course are you doing at UAL? Art Direction at LCC
+- Favourite song at the moment? [Yaeji—WAKING UP DOWN]
+ Favourite book at the moment? Currently reading Drive your Plow Over the Bones of the Dead by Olga Tokarczuk and Mercies, a selection of poems by Anne Sexton
+- Favourite artist at the moment: Hito Steyerl
+- Favourite thing to do at the moment: Hang out with my rats and bake vegan cakes ^_^
+
+
 [Vincenzo Ottino](https://vincenzoottino.hotglue.me/) aka Drunken Criminal via the Wu-Tang name generator (ironical for a nondrinker, isn't it?)
 - How to you want people to address you? Vincenzo (pronounced as vin·chen·zow) but also Vincent or Vince works too, he/they
 - How are you feeling today? Feeling curious and ready to explore!
