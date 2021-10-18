@@ -393,7 +393,7 @@ https://www.youtube.com/watch?v=0F7XBwFwA-M (this piece of art)
 - Favourite thing to do at the moment: 
 I have a huge fear of the unknown so I feel I have to confront things I'm scared of, this summer that was meeting lots of new friends and people on a friend app called Bumble. I'm also stupid and like climbing on things I shouldn't or simply being on the otherside of the railings.  
 
-[Lenka Della-Porta](https://lenkadellaporta.com/) aka jgl aka cyber aka [Profound Demon - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+[Lenka Della-Porta](https://lenkadellaporta.com/) aka [Profound Demon - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Lenka, she/her
 - How are you feeling today? Tired! I blame the cold weather
