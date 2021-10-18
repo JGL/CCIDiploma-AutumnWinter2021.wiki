@@ -447,7 +447,7 @@ my instagram is @ronfellow
 - How to you want people to address you?
   _Ronnie_
 - How are you feeling today?
-  _Great_ :^)
+  _Great :^)_
 - What course are you doing at UAL?
   _Animation_
 - Favourite song at the moment?
@@ -455,7 +455,7 @@ my instagram is @ronfellow
 - Favourite book at the moment?
   _Hitchhiker's guide to the galaxy_
 - Favourite artist at the moment
-  _Braulio Amado_ (check him out on instagram he's great)
+  _Braulio Amado (check him out on instagram he's great)_
 - Favourite thing to do at the moment
   _doing a lot of music stuff right now_
 
