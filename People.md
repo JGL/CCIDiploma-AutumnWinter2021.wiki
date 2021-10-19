@@ -469,3 +469,14 @@ my elite wu tang name is "stylist slashing"
 - Favourite book at the moment? Architecture of Happiness
 - Favourite artist at the moment: Yebba
 - Favourite thing to do at the moment: Getting lost while exploring London
+
+
+[**Vasilisa**] (https://instagram.com/skasca) aka _Vasia_ aka  [B-loved Watcher](https://www.mess.be/inickgenwuname.php).
+
+_- How to you want people to address you? _Vasia, she/her
+_- How are you feeling today?_ 😸 
+_- What course are you doing at UAL?_ Graphic Communication Design at CSM
+_- Favourite song at the moment?_ [Salvation & Reminiscing by Roland Kirk](https://www.youtube.com/watch?v=olv08lQv7fM)
+_- Favourite book at the moment?_ [Digital Labour and Karl Marx by Christian Fuchs](https://www.goodreads.com/book/show/17939361-digital-labour-and-karl-marx)
+_- Favourite artist at the moment:_ [Ana Mendieta](https://en.wikipedia.org/wiki/Ana_Mendieta)
+_- Favourite thing to do at the moment:_ Whittling  
