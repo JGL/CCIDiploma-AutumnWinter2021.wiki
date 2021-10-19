@@ -460,3 +460,12 @@ my elite wu tang name is "stylist slashing"
 - Favourite thing to do at the moment
   _very busy but enjoying doing a lot of music stuff right now_
 
+[Kehinde Akinnusoye] aka Mad Prophet - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Kenny
+- How are you feeling today? "Adventurous"
+- What course are you doing at UAL? Creative Computing Grad Diploma
+- Favourite song at the moment? [Stand by Yebba] 
+- Favourite book at the moment? Architecture of Happiness
+- Favourite artist at the moment: Yebba
+- Favourite thing to do at the moment: Getting lost while exploring London
