@@ -473,10 +473,10 @@ my elite wu tang name is "stylist slashing"
 
 [Vasilisa](instagram.com/skasca) aka _Vasia_ aka  [B-loved Watcher](https://www.mess.be/inickgenwuname.php).
 
-- _How to you want people to address you?_ Vasia, she/her
-- _How are you feeling today? _ 😸 
-- _What course are you doing at UAL?_ Graphic Communication Design at CSM
-- _Favourite song at the moment?_ [Salvation & Reminiscing by Roland Kirk](https://www.youtube.com/watch?v=olv08lQv7fM)
-- _Favourite book at the moment?_ [Digital Labour and Karl Marx by Christian Fuchs](https://www.goodreads.com/book/show/17939361-digital-labour-and-karl-marx)
-- _Favourite artist at the moment:_ [Ana Mendieta](https://en.wikipedia.org/wiki/Ana_Mendieta)
-- _Favourite thing to do at the moment:_ Whittling  
+- _How to you want people to address you?_   Vasia, she/her
+- _How are you feeling today?_   😸 
+- _What course are you doing at UAL?_   Graphic Communication Design at CSM
+- _Favourite song at the moment?_   [Salvation & Reminiscing by Roland Kirk](https://www.youtube.com/watch?v=olv08lQv7fM)
+- _Favourite book at the moment?_   [Digital Labour and Karl Marx by Christian Fuchs](https://www.goodreads.com/book/show/17939361-digital-labour-and-karl-marx)
+- _Favourite artist at the moment:_   [Ana Mendieta](https://en.wikipedia.org/wiki/Ana_Mendieta)
+- _Favourite thing to do at the moment:_   Whittling  
