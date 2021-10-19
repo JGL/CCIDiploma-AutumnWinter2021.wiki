@@ -56,7 +56,7 @@ Beth Seeboo aka shrieken ninja by Wu-Tang aka Beth S'booooooooo.
 - Favourite thing to do at the moment: Reading and flicking through arty books.
 Website here if you wannnnnna look - https://bethanyseeboo.carbonmade.com/
 
-[Klaudia Pacharew] 
+[Klaudia Pacharew] aka Mad Mastermind 
 
 - How to you want people to address you? Klaudia, she/her
 - How are you feeling today? Excited but also a little anxious! - I guess it's a good thing on the first day!
