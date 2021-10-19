@@ -471,7 +471,7 @@ my elite wu tang name is "stylist slashing"
 - Favourite thing to do at the moment: Getting lost while exploring London
 
 
-[**Vasilisa**] (https://instagram.com/skasca) aka _Vasia_ aka  [B-loved Watcher](https://www.mess.be/inickgenwuname.php).
+[Vasilisa](instagram.com/skasca) aka _Vasia_ aka  [B-loved Watcher](https://www.mess.be/inickgenwuname.php).
 
 _- How to you want people to address you? _Vasia, she/her
 _- How are you feeling today?_ 😸 
