@@ -8,6 +8,16 @@
 - Favourite artist at the moment: [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
 
+Tom Barling Gasson aka wrecker well-thought-of - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino.
+
+How to you want people to address you? Tom, he/him
+How are you feeling today? Nervous!
+What course are you doing at UAL? I'm a Student on BA GCD at CSM
+Favourite song at the moment? Dinosaur by Fog Lake (https://www.youtube.com/watch?v=m5hHXKIg8oY&ab_channel=DavidDeanBurkhart)
+Favourite book at the moment? Art Since 1900 - Hal Foster
+Favourite artist at the moment: Marco Tirelli (https://cardigallery.com/exhibitions/marco-tirelli/)
+Favourite thing to do at the moment: Go to this cafe called Italo in Vauxhall 
+
 Beatrice Bredikyte [aka Lord Unhinged](https://www.mess.be/inickgenwuname.php) My Instagram username is @stebuklingabite3 which translated from Lithuanian language means "the miraculous bee". This is because my Family and closest friends call me "Bite" which stands for "Bee" in English. I hope that makes sense, my English skills are weird. :-)
 
 * How do you want people to address you? Beatrice, she/her
