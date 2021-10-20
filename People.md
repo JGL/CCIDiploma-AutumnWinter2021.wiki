@@ -111,6 +111,18 @@ Elliott Luke Highmore www.janarmean.co.uk
 - What is your favourite song at the moment? Playground Love by Air
 - What is your book at the moment? Notes from Underground by Dostoevsky 
 
+
+Robyn Tryphena Valentine aka intellectual wizard via wu tang
+
+- How to you want people to address you? Robyn/ bobs, she/her
+- How are you feeling today? fantastic 
+- What course are you doing at UAL? fine art painting @ camberwell 
+- Favourite song at the moment? Stardust by Samara Joy https://www.youtube.com/watch?v=PReIQdYrXKk&ab_channel=WhirlwindRecordings 
+- Favourite book at the moment? Not I Nor Other Than I by Russel Williams (last president of Manchester Buddhist Centre) via https://www.waterstones.com/book/not-i-not-other-than-i/russel-williams/steve-taylor/9781782797296 
+- Favourite artist at the moment: David Lynch or Roger Ballen (specifically his films)
+- Favourite thing to do at the moment and also all the time for the rest of my life: Ride my bike 
+
+
 [Jordan Sterry](https://www.instagram.com/jordan.sterry/) aka [Profound Assassin - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Jordan, he/him
