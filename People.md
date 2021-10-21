@@ -482,7 +482,7 @@ my elite wu tang name is "stylist slashing"
 - How are you feeling today?
   _Great :^)_
 - What course are you doing at UAL?
-  _Animation_
+  _Animation @ LCC_
 - Favourite song at the moment?
   _The only fools and horses theme song_
 - Favourite book at the moment?
