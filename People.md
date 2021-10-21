@@ -26,7 +26,16 @@ What course are you doing at UAL? I'm a Student on BA GCD at CSM
 Favourite song at the moment? Dinosaur by Fog Lake (https://www.youtube.com/watch?v=m5hHXKIg8oY&ab_channel=DavidDeanBurkhart)
 Favourite book at the moment? Art Since 1900 - Hal Foster
 Favourite artist at the moment: Marco Tirelli (https://cardigallery.com/exhibitions/marco-tirelli/)
-Favourite thing to do at the moment: Go to this cafe called Italo in Vauxhall 
+Favourite thing to do at the moment: Go to this cafe called Italo in Vauxhall
+
+Huda Caglayan - Mercenary Offensive aka @laaatow
+How do you want people to address you? Huda, they/ them
+How are you feeling today? overwhelmed
+What course are you doing at UAL?  Diploma in Creative Computing at the Creative Computing Institute and  BA Fine Art at Chelsea college of arts
+Favourite song at the moment? https://open.spotify.com/track/2bYTEYwnHgNfE413A1b8Xu?si=b7ae3cd3d6434a31
+Favourite book at the moment? Neapolitan Novels
+Favourite artist at the moment: Neil Harbisson
+Favourite thing to do at the moment: cuddle with my cat
 
 Beatrice Bredikyte [aka Lord Unhinged](https://www.mess.be/inickgenwuname.php) My Instagram username is @stebuklingabite3 which translated from Lithuanian language means "the miraculous bee". This is because my Family and closest friends call me "Bite" which stands for "Bee" in English. I hope that makes sense, my English skills are weird. :-)
 
