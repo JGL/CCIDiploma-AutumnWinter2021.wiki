@@ -522,3 +522,13 @@ my elite wu tang name is "stylist slashing"
 - _Favourite book at the moment?_   [Digital Labour and Karl Marx by Christian Fuchs](https://www.goodreads.com/book/show/17939361-digital-labour-and-karl-marx)
 - _Favourite artist at the moment:_   [Ana Mendieta](https://en.wikipedia.org/wiki/Ana_Mendieta)
 - _Favourite thing to do at the moment:_   Whittling  
+
+[Lauren Nasrallah: https://www.instagram.com/laurenxnasrallah/ & https://soundcloud.com/lauren-nasrallah) aka Scratchin' Watcher via Wu Tang name generator
+
+- How to you want people to address you? Lauren, she/her/they/them
+- How are you feeling today? Tired
+- What course are you doing at UAL? Sound Arts & Design (with Creative Computing)
+- Favourite song at the moment? https://phormixrecords.bandcamp.com/album/boris-barksdale-slip-the-pick
+- Favourite book at the moment? Glitch Feminism 
+- Favourite artist at the moment: Jana Winderen 
+- Favourite thing to do at the moment: Endurance/Gravel cycling 
