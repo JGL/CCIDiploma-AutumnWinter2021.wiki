@@ -12,13 +12,14 @@ Tom Barling Gasson aka wrecker well-thought-of - via the Wu-Tang name generator 
 
 Chiara Pesci aka Genus Mustela Master via wu-tang
 
-How to you want people to address you? Chiara, she/her
-How are you feeling today? Excited!
-What course are you doing at UAL? im studying BA graphic design at camberwell
-Favourite song at the moment? ctrl alt del by bakar 
-Favourite book at the moment? Atlas shrugged by Ayn Rand 
-Favourite artist at the moment: @threadstories on instagram 
-Favourite thing to do at the moment: drink wine and paint  
+* How to you want people to address you? Chiara, she/her
+* How are you feeling today? Excited!
+* What course are you doing at UAL? im studying BA graphic design at camberwell
+* Favourite song at the moment? ctrl alt del by bakar 
+* Favourite book at the moment? Atlas shrugged by Ayn Rand 
+* Favourite artist at the moment: @threadstories on instagram 
+* Favourite thing to do at the moment: drink wine and paint 
+ 
 
 How to you want people to address you? Tom, he/him
 How are you feeling today? Nervous!
