@@ -532,3 +532,13 @@ my elite wu tang name is "stylist slashing"
 - Favourite book at the moment? Glitch Feminism 
 - Favourite artist at the moment: Jana Winderen 
 - Favourite thing to do at the moment: Endurance/Gravel cycling 
+
+Daniel Melkvi 
+
+How do you want people to address you? Dan He/Him
+How are you feeling today? Centered 
+What course are you doing at UAL? BA Sound Arts & Design
+Favourite song at the moment? Unfolding by Lorn
+Favourite book at the moment? Dark Ecology by Timothy Morton
+Favourite artist at the moment:  Denis Villeneuve
+Favourite thing to do at the moment: Sleep // Daydream
