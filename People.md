@@ -549,8 +549,8 @@ Unfolding by Lorn
 - Favourite book at the moment? 
 Dark Ecology by Timothy Morton
 
--Favourite artist at the moment:  
+- Favourite artist at the moment:  
 Denis Villeneuve
 
--Favourite thing to do at the moment: 
+- Favourite thing to do at the moment: 
 Sleep // Daydream
