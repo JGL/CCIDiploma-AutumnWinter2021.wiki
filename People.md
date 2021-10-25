@@ -19,16 +19,14 @@
 - Favourite thing to do at the moment: Listen to music, DJ and go and see live music on the weekend
 
 
-***
-
-Anastasia Prosina (Nastya) aka Arrogant Bandit. @nastya_allen
-**How to you want people to address you? **Anastasia/Nastya (Nas-tee-ya) she/her
-**How are you feeling today?** Vibey
-**What course are you doing at UAL? **Creative Direction for Fashion at London College of Fashion
-**Favourite song at the moment?** you can't hide/shame on you - LCD Soundsystem
-**Favourite book at the moment?** Gorky Park by Martin Cruz Smith
-**Favourite artist at the moment:** Erin M. Riley @erinmriley
-**Favourite thing to do at the moment:** Gym - the best de-stress method ive found
+Anastasia Prosina (Nastya) aka Arrogant Bandit.
+* **How to you want people to address you? **Anastasia/Nastya (Nas-tee-ya) she/her
+* **How are you feeling today?** Vibey
+* **What course are you doing at UAL? **Creative Direction for Fashion at London College of Fashion
+* **Favourite song at the moment?** you can't hide/shame on you - LCD Soundsystem
+* **Favourite book at the moment?** Gorky Park by Martin Cruz Smith
+* **Favourite artist at the moment:** Erin M. Riley @erinmriley
+* **Favourite thing to do at the moment:** Gym - the best de-stress method ive found
 
 
 [Jade Nicklin](https://www.instagram.com/jnckln/) aka [Zexy Prophet  - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
