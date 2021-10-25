@@ -1,12 +1,13 @@
-[Joel Gethin Lewis](https://joelgethinlewis.com/) aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+Selin Guner aka jgl aka [Unlucky Overlord - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
-- How to you want people to address you? Joel, he/him
-- How are you feeling today? Excited!
-- What course are you doing at UAL? I'm a lecturer on the Diploma in Creative Computing at the Creative Computing Institute
-- Favourite song at the moment? [Sandstone by Nathan Fake](https://bleep.com/release/245260-nathan-fake-sandstone?lang=en)
-- Favourite book at the moment? [CAPS LOCK -How capitalism took hold of graphic design, and how to escape from it ](https://www.valiz.nl/en/publications/caps-lock.html)
-- Favourite artist at the moment: [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)
-- Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
+- How to you want people to address you? Selin, She/Her
+- How are you feeling today? Very grateful and excited
+- What course are you doing at UAL? My main degree is Fine Art:Sculpture 
+- Favourite song at the moment? Bridge by OVERWERK 
+- Favourite book at the moment? currently reading Castle by Franz Kafka
+- Favourite artist at the moment: Becky Beasley and always Rei Kawakubo
+- Favourite thing to do at the moment: 
+
 
 [Rowan Pacey](https://www.instagram.com/rowsnaps/) aka [Fearless Worlock - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
