@@ -20,9 +20,9 @@
 
 
 [Anastasia Prosina](https://www.instagram.com/nastya_allen/) (Nastya) aka Arrogant Bandit.
-* **How to you want people to address you? ** Anastasia/Nastya (Nas-tee-ya) she/her
+* **How to you want people to address you?** Anastasia/Nastya (Nas-tee-ya) she/her
 * **How are you feeling today?** Vibey
-* **What course are you doing at UAL? ** Creative Direction for Fashion at London College of Fashion
+* **What course are you doing at UAL?** Creative Direction for Fashion at London College of Fashion
 * **Favourite song at the moment?** you can't hide/shame on you - LCD Soundsystem
 * **Favourite book at the moment?** Gorky Park by Martin Cruz Smith
 * **Favourite artist at the moment:** Erin M. Riley @erinmriley
