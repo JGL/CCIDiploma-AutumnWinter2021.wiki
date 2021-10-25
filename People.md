@@ -13,7 +13,7 @@
 - How to you want people to address you? Rowan, she/her
 - How are you feeling today? Tired, but good
 - What course are you doing at UAL? Creative Direction for Fashion at LCF
-- Favourite song at the moment? [Tondon by Disclosure](https://www.youtube.com/watch?v=PD3u5P08UUE)
+- Favourite song at the moment? [Tondo by Disclosure](https://www.youtube.com/watch?v=PD3u5P08UUE)
 - Favourite book at the moment? [Poverty Safari](https://www.simonandschuster.com/books/Poverty-Safari/Darren-McGarvey/9781951627089)
 - Favourite artist at the moment: [James Bartolacci](https://www.jamesbartolacci.com/paintings)
 - Favourite thing to do at the moment: Listen to music, DJ and go and see live music on the weekend
