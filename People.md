@@ -562,3 +562,13 @@ Daniel Melkvi aka [Ruff Overlord  - via the Wu-Tang name generator that Donald G
 - Favourite book at the moment? [Dark Ecology by Timothy Morton](https://cup.columbia.edu/book/dark-ecology/9780231177528)
 - Favourite artist at the moment: Denis Villeneuve
 - Favourite thing to do at the moment: Sleep // Daydream
+
+Owen Green
+
+- How do you want people to address you? Owen, he/him
+- How are you feeling today? Mildly de-hydrated.
+- What course are you doing at UAL? BA Fine Art Painting at Camberwell
+- Favourite song at the moment? US Navy Song by B.J. Snowden
+- Favourite book at the moment? have been enjoying A Peoples Tragedy by Orlando Figgs for a while
+- Favourite artist at the moment: feel like my love for Philip Ross can only grow.
+- Favourite thing to do at the moment: being uncompromisingly busy and social.
