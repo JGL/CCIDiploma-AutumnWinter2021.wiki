@@ -8,7 +8,7 @@
 - Favourite artist at the moment: [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
 
-[Jade Nicklin](https://www.instagram.com/jnckln/) aka jgl aka cyber aka [Zexy Prophet  - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+[Jade Nicklin](https://www.instagram.com/jnckln/) aka [Zexy Prophet  - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Jade, she/her
 - How are you feeling today? Yeah, feeling good, bit tired
