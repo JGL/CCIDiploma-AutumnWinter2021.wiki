@@ -8,6 +8,16 @@
 - Favourite artist at the moment: [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
 
+[Rowan Pacey](https://www.instagram.com/rowsnaps/) aka [Fearless Worlock - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Rowan, she/her
+- How are you feeling today? Tired, but good
+- What course are you doing at UAL? Creative Direction for Fashion at LCF
+- Favourite song at the moment? [Tondon by Disclosure](https://www.youtube.com/watch?v=PD3u5P08UUE)
+- Favourite book at the moment? [Poverty Safari](https://www.simonandschuster.com/books/Poverty-Safari/Darren-McGarvey/9781951627089)
+- Favourite artist at the moment: [James Bartolacci](https://www.jamesbartolacci.com/paintings)
+- Favourite thing to do at the moment: Listen to music, DJ and go and see live music on the weekend
+
 [Jade Nicklin](https://www.instagram.com/jnckln/) aka [Zexy Prophet  - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Jade, she/her
