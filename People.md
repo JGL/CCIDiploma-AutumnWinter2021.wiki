@@ -533,24 +533,12 @@ my elite wu tang name is "stylist slashing"
 - Favourite artist at the moment: Jana Winderen 
 - Favourite thing to do at the moment: Endurance/Gravel cycling 
 
-Daniel Melkvi 
+Daniel Melkvi aka [Ruff Overlord  - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How do you want people to address you? Dan He/Him
-
-- How are you feeling today? 
-Centered 
-
-- What course are you doing at UAL? 
-BA Sound Arts & Design
-
-- Favourite song at the moment? 
-Unfolding by Lorn
-
-- Favourite book at the moment? 
-Dark Ecology by Timothy Morton
-
-- Favourite artist at the moment:  
-Denis Villeneuve
-
-- Favourite thing to do at the moment: 
-Sleep // Daydream
+- How are you feeling today? Centered 
+- What course are you doing at UAL? BA Sound Arts & Design at LCC
+- Favourite song at the moment? [Unfolding by Lorn](https://www.youtube.com/watch?v=X1O6girxmac)
+- Favourite book at the moment? [Dark Ecology by Timothy Morton](https://cup.columbia.edu/book/dark-ecology/9780231177528)
+- Favourite artist at the moment: Denis Villeneuve
+- Favourite thing to do at the moment: Sleep // Daydream
