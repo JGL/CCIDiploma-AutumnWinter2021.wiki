@@ -1,44 +1,22 @@
-Selin Guner aka jgl aka [Unlucky Overlord - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+[Joel Gethin Lewis](https://joelgethinlewis.com/) aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
-- How to you want people to address you? Selin, She/Her
-- How are you feeling today? Very grateful and excited
-- What course are you doing at UAL? My main degree is Fine Art:Sculpture 
-- Favourite song at the moment? Bridge by OVERWERK 
-- Favourite book at the moment? currently reading Castle by Franz Kafka
-- Favourite artist at the moment: Becky Beasley and always Rei Kawakubo
-- Favourite thing to do at the moment: 
+- How to you want people to address you? Joel, he/him
+- How are you feeling today? Excited!
+- What course are you doing at UAL? I'm a lecturer on the Diploma in Creative Computing at the Creative Computing Institute
+- Favourite song at the moment? [Sandstone by Nathan Fake](https://bleep.com/release/245260-nathan-fake-sandstone?lang=en)
+- Favourite book at the moment? [CAPS LOCK -How capitalism took hold of graphic design, and how to escape from it ](https://www.valiz.nl/en/publications/caps-lock.html)
+- Favourite artist at the moment: [Annie Albers](https://en.wikipedia.org/wiki/Anni_Albers)
+- Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.bbc.co.uk/programmes/articles/2BN5HYHCwVPS1Krvzsk5wB2/the-couch-to-5k-challenge-makeyourmove) for the third time through lockdown, after I got injured, again
 
+[Joel Gethin Lewis](https://joelgethinlewis.com/) aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
-[Rowan Pacey](https://www.instagram.com/rowsnaps/) aka [Fearless Worlock - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-
-- How to you want people to address you? Rowan, she/her
-- How are you feeling today? Tired, but good
-- What course are you doing at UAL? Creative Direction for Fashion at LCF
-- Favourite song at the moment? [Tondo by Disclosure](https://www.youtube.com/watch?v=PD3u5P08UUE)
-- Favourite book at the moment? [Poverty Safari](https://www.simonandschuster.com/books/Poverty-Safari/Darren-McGarvey/9781951627089)
-- Favourite artist at the moment: [James Bartolacci](https://www.jamesbartolacci.com/paintings)
-- Favourite thing to do at the moment: Listen to music, DJ and go and see live music on the weekend
-
-
-[Anastasia Prosina](https://www.instagram.com/nastya_allen/) (Nastya) aka Arrogant Bandit.
-* **How to you want people to address you?** Anastasia/Nastya (Nas-tee-ya) she/her
-* **How are you feeling today?** Vibey
-* **What course are you doing at UAL?** Creative Direction for Fashion at London College of Fashion
-* **Favourite song at the moment?** you can't hide/shame on you - LCD Soundsystem
-* **Favourite book at the moment?** Gorky Park by Martin Cruz Smith
-* **Favourite artist at the moment:** Erin M. Riley @erinmriley
-* **Favourite thing to do at the moment:** Gym - the best de-stress method ive found
-
-
-[Jade Nicklin](https://www.instagram.com/jnckln/) aka [Zexy Prophet  - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-
-- How to you want people to address you? Jade, she/her
-- How are you feeling today? Yeah, feeling good, bit tired
-- What course are you doing at UAL? BA Illustration at Camberwell
-- Favourite song at the moment? [Beach House Bloom](https://www.youtube.com/watch?v=-3frA_rj918)
-- Favourite book at the moment? [Reading Lolita in Tehran](https://en.wikipedia.org/wiki/Reading_Lolita_in_Tehran)
-- Favourite artist at the moment: [Theaster Gates](https://en.wikipedia.org/wiki/Theaster_Gates)
-- Favourite thing to do at the moment: Doing Pottery
+- How to you want people to address you? Bertie, he/him
+- How are you feeling today? Excited!
+- What course are you doing at UAL? BA Fine Art
+- Favourite song at the moment? Preservation - Eartheater
+- Favourite book at the moment? Derek Jarman's Garden
+- Favourite artist at the moment: Marguerite Humaeu 
+- Favourite thing to do at the moment: Read and paint
 
 Tom Barling Gasson aka wrecker well-thought-of - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino.
 
@@ -554,34 +532,3 @@ my elite wu tang name is "stylist slashing"
 - _Favourite book at the moment?_   [Digital Labour and Karl Marx by Christian Fuchs](https://www.goodreads.com/book/show/17939361-digital-labour-and-karl-marx)
 - _Favourite artist at the moment:_   [Ana Mendieta](https://en.wikipedia.org/wiki/Ana_Mendieta)
 - _Favourite thing to do at the moment:_   Whittling  
-
-[Lauren Nasrallah: https://www.instagram.com/laurenxnasrallah/ & https://soundcloud.com/lauren-nasrallah) aka Scratchin' Watcher via Wu Tang name generator
-
-- How to you want people to address you? Lauren, she/her/they/them
-- How are you feeling today? Tired
-- What course are you doing at UAL? Sound Arts & Design (with Creative Computing)
-- Favourite song at the moment? https://phormixrecords.bandcamp.com/album/boris-barksdale-slip-the-pick
-- Favourite book at the moment? Glitch Feminism 
-- Favourite artist at the moment: Jana Winderen 
-- Favourite thing to do at the moment: Endurance/Gravel cycling 
-
-Daniel Melkvi aka [Ruff Overlord  - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-
-- How do you want people to address you? Dan He/Him
-- How are you feeling today? Centered 
-- What course are you doing at UAL? BA Sound Arts & Design at LCC
-- Favourite song at the moment? [Unfolding by Lorn](https://www.youtube.com/watch?v=X1O6girxmac)
-- Favourite book at the moment? [Dark Ecology by Timothy Morton](https://cup.columbia.edu/book/dark-ecology/9780231177528)
-- Favourite artist at the moment: Denis Villeneuve
-- Favourite thing to do at the moment: Sleep // Daydream
-
-Owen Green
-
-- How do you want people to address you? Owen, he/him
-- How are you feeling today? Mildly de-hydrated.
-- What course are you doing at UAL? BA Fine Art Painting at Camberwell
-- Favourite song at the moment? US Navy Song by B.J. Snowden
-- Favourite book at the moment? have been enjoying A Peoples Tragedy by Orlando Figgs for a while
-- Favourite artist at the moment: feel like my love for Philip Ross can only grow.
-- Favourite thing to do at the moment: being uncompromisingly busy and social.
-***
