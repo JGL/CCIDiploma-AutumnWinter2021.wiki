@@ -7,7 +7,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 5 - Monday 1st November 2021 (week 44 of 52)
 
-1. 1030-1050: Constnace Radford
+1. 1030-1050: Constance Radford
 2. 1100-1120: Eleanor Renwick
 3. 1130-1150: Ella Rossy Leahy
 4. 1200-1220: Bethany Seeboo
