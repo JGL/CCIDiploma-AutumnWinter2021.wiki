@@ -532,3 +532,13 @@ my elite wu tang name is "stylist slashing"
 - _Favourite book at the moment?_   [Digital Labour and Karl Marx by Christian Fuchs](https://www.goodreads.com/book/show/17939361-digital-labour-and-karl-marx)
 - _Favourite artist at the moment:_   [Ana Mendieta](https://en.wikipedia.org/wiki/Ana_Mendieta)
 - _Favourite thing to do at the moment:_   Whittling  
+
+Owen Green
+
+    How do you want people to address you? Owen, he/him
+    How are you feeling today? Mildly de-hydrated.
+    What course are you doing at UAL? BA Fine Art Painting at Camberwell
+    Favourite song at the moment? US Navy Song by B.J. Snowden
+    Favourite book at the moment? have been enjoying A Peoples Tragedy by Orlando Figgs for a while
+    Favourite artist at the moment: feel like my love for Philip Ross can only grow.
+    Favourite thing to do at the moment: being uncompromisingly busy and social.
