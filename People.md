@@ -535,10 +535,10 @@ my elite wu tang name is "stylist slashing"
 
 Owen Green
 
-    How do you want people to address you? Owen, he/him
-    How are you feeling today? Mildly de-hydrated.
-    What course are you doing at UAL? BA Fine Art Painting at Camberwell
-    Favourite song at the moment? US Navy Song by B.J. Snowden
-    Favourite book at the moment? have been enjoying A Peoples Tragedy by Orlando Figgs for a while
-    Favourite artist at the moment: feel like my love for Philip Ross can only grow.
-    Favourite thing to do at the moment: being uncompromisingly busy and social.
+- How do you want people to address you? Owen, he/him
+- How are you feeling today? Mildly de-hydrated.
+- What course are you doing at UAL? BA Fine Art Painting at Camberwell
+- Favourite song at the moment? US Navy Song by B.J. Snowden
+- Favourite book at the moment? have been enjoying A Peoples Tragedy by Orlando Figgs for a while
+- Favourite artist at the moment: feel like my love for Philip Ross can only grow.
+- Favourite thing to do at the moment: being uncompromisingly busy and social.
