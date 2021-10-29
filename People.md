@@ -547,7 +547,7 @@ Owen Green
 
 - How to you want people to address you? Lauren, she/her/they/them
 - How are you feeling today? Tired
-- What course are you doing at UAL? Sound Arts & Design (with Creative Computing)
+- What course are you doing at UAL? Sound Arts & Design (with Creative Computing) at LCC
 - Favourite song at the moment? https://phormixrecords.bandcamp.com/album/boris-barksdale-slip-the-pick
 - Favourite book at the moment? Glitch Feminism
 - Favourite artist at the moment: Jana Winderen
