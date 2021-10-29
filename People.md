@@ -542,3 +542,13 @@ Owen Green
 - Favourite book at the moment? have been enjoying A Peoples Tragedy by Orlando Figgs for a while
 - Favourite artist at the moment: feel like my love for Philip Ross can only grow.
 - Favourite thing to do at the moment: being uncompromisingly busy and social.
+
+[Lauren Nasrallah](https://www.instagram.com/laurenxnasrallah/) [https://soundcloud.com/lauren-nasrallah](https://soundcloud.com/lauren-nasrallah) aka Scratchin' Watcher via Wu Tang name generator
+
+    How to you want people to address you? Lauren, she/her/they/them
+    How are you feeling today? Tired
+    What course are you doing at UAL? Sound Arts & Design (with Creative Computing)
+    Favourite song at the moment? https://phormixrecords.bandcamp.com/album/boris-barksdale-slip-the-pick
+    Favourite book at the moment? Glitch Feminism
+    Favourite artist at the moment: Jana Winderen
+    Favourite thing to do at the moment: Endurance/Gravel cycling
