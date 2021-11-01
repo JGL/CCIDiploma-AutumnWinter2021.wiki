@@ -20,7 +20,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 6 - Monday 8th November 2021 (week 45 of 52)
 
-1. 1030-1050: William aka Lucien Sylvester
+1. 1030-1050: Celune Acheampong
 2. 1100-1120: Lalma Takoor
 3. 1130-1150: Rosa Tweedale Gamsu
 4. 1200-1220: Robyn Valentine
