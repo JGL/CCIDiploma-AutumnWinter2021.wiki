@@ -1,22 +1,18 @@
 Joel Gethin Lewis aka jgl aka cyber aka Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino.
 
 How to you want people to address you? Joel, he/him
+
 How are you feeling today? Excited!
+
 What course are you doing at UAL? I'm a lecturer on the Diploma in Creative Computing at the Creative Computing Institute
+
 Favourite song at the moment? Sandstone by Nathan Fake
+
 Favourite book at the moment? CAPS LOCK -How capitalism took hold of graphic design, and how to escape from it
+
 Favourite artist at the moment: Annie Albers
+
 Favourite thing to do at the moment: Run! I've been doing my Couch to 5k for the third time through lockdown, after I got injured, again
-
-Ella Ross-Leahy aka Mercenary Defeaning - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-
-- How to you want people to address you? Ella, she/her
-- How are you feeling today? Relaxed 
-- What course are you doing at UAL? BA Fine Art: Photography with Creative Computing Diploma at Camberwell!
-- Favourite song at the moment? When You Were Mine - Joy Crookes 
-- Favourite book at the moment? Invisible Women - Exposing Data Bias in a World Designed for Men by Caroline Criado Perez 
-- Favourite artist at the moment: Helene Binét and Robbie Barrat
-- Favourite thing to do at the moment: Going to pubs, galleries and seeing friends I haven’t seen for a while due to lockdown 
 
 Bertie Garnett
 
@@ -562,3 +558,13 @@ Owen Green
 - Favourite book at the moment? Glitch Feminism
 - Favourite artist at the moment: Jana Winderen
 - Favourite thing to do at the moment: Endurance/Gravel cycling
+
+Ella Ross-Leahy aka Mercenary Defeaning - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Ella, she/her
+- How are you feeling today? Relaxed 
+- What course are you doing at UAL? BA Fine Art: Photography with Creative Computing Diploma at Camberwell!
+- Favourite song at the moment? When You Were Mine - Joy Crookes 
+- Favourite book at the moment? Invisible Women - Exposing Data Bias in a World Designed for Men by Caroline Criado Perez 
+- Favourite artist at the moment: Helene Binét and Robbie Barrat
+- Favourite thing to do at the moment: Going to pubs, galleries and seeing friends I haven’t seen for a while due to lockdown 
