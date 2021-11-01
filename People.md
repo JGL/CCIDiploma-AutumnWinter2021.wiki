@@ -568,3 +568,15 @@ Ella Ross-Leahy aka Mercenary Defeaning - via the Wu-Tang name generator that Do
 - Favourite book at the moment? Invisible Women - Exposing Data Bias in a World Designed for Men by Caroline Criado Perez 
 - Favourite artist at the moment: Helene Binét and Robbie Barrat
 - Favourite thing to do at the moment: Going to pubs, galleries and seeing friends I haven’t seen for a while due to lockdown 
+
+Mazano (Isaac) Semwayo 
+aka. Zexy Wanderer
+
+- How to you want people to address you? Maz / Mazano, he/him
+- How are you feeling today? Sleepy
+- What course are you doing at UAL? Visual Merchandising and Branding 
+- Favourite song at the moment? Wax The Van - Arthur Russell
+- Favourite book at the moment? The Topeka School - Ben Lerner
+- Favourite artist at the moment: Jeron Braxton
+- Favourite thing to do at the moment: CAD
+
