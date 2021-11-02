@@ -6,6 +6,8 @@ Welcome to the Creative Computing Institute Diploma in Creative Computing 2020/2
 
 [Here are the people on this course](People).
 
-STOP PRESS! Please see [Finn's wiki page for exercise solutions and other things](https://github.com/finnteo/dip-cc-2021-22/wiki).
+Please see [Finn's wiki page for exercise solutions and other things](https://github.com/finnteo/dip-cc-2021-22/wiki).
+
+Please see [this page from Golan levin with solutions to ALL the exercises](https://github.com/CodeAsCreativeMedium/exercises)!
 
 Also see [Diploma 20-21 Students' Notes](https://github.com/rociorey/cci-2020/wiki).
