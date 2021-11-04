@@ -5,19 +5,6 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 5 - Monday 1st November 2021 (week 44 of 52)
-
-1. 1030-1050: Constance Radford
-2. 1100-1120: Eleanor Renwick
-3. 1130-1150: Ella Rossy Leahy
-4. 1200-1220: Bethany Seeboo
-5. 1230-1250: Ophelie Selz
-6. 1500-1520: Isaac Semwayo
-7. 1530-1550: Gil Sherman
-8. 1600-1620: Oliver Shipton
-9. 1630-1650: Jordan Sterry
-10. 1700-1720: Dolores Swann
-
 ## Week 6 - Monday 8th November 2021 (week 45 of 52)
 
 1. 1030-1050: Celune Acheampong
@@ -26,7 +13,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1200-1220: Robyn Valentine
 5. 1230-1250: Morgan Vant Hoff
 6. 1400-1420: Wiktoria Witczak
-7. 1430-1450: James Gibbons-MacGregor
+7. 1430-1450: Phoebe Price
 8. 1500-1520: Connie Balaam
 9. 1530-1550: April Y Chu
 10. 1600-1620: Yufan Liu
@@ -152,3 +139,16 @@ Old tutorials:
 10. 1600-1620: Vasilisa Petrova
 11. 1630-1650: Phoebe Price
 12. 1700-1720: Anastasia Prosina
+
+## Week 5 - Monday 1st November 2021 (week 44 of 52)
+
+1. 1030-1050: Constance Radford
+2. 1100-1120: Eleanor Renwick
+3. 1130-1150: Ella Rossy Leahy
+4. 1200-1220: Bethany Seeboo
+5. 1230-1250: Ophelie Selz
+6. 1500-1520: Isaac Semwayo
+7. 1530-1550: Gil Sherman
+8. 1600-1620: Oliver Shipton
+9. 1630-1650: Jordan Sterry
+10. 1700-1720: Dolores Swann
