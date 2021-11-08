@@ -608,8 +608,8 @@ Wiktoria Witczak
 - How to you want people to address you? Wiktoria she/her
 - How are you feeling today? overcaffeinated
 - What course are you doing at UAL? BA Fine Art: Painting at Camberwell
-- Favourite song at the moment? 
+- Favourite song at the moment? Ziomcy - Stary Ford/ Zdejm kapelusz
 - Favourite book at the moment? 'The Scent of a Man' by Agneta Pleijel
 - Favourite artist at the moment: Craig Boagey
-- Favourite thing to do at the moment: 
+- Favourite thing to do at the moment: video calling
 
