@@ -622,3 +622,12 @@ Wiktoria Witczak
 - Favourite artist at the moment: Craig Boagey
 - Favourite thing to do at the moment: video calling
 
+Alex Pavelescu
+- How to you want people to address you? Alex he/him
+- How are you feeling today? efficient
+- What course are you doing at UAL? BA Fine Art: Sculpture at Camberwell
+- Favourite song at the moment? Cafe Sputnik electronic exotica from Russia
+- Favourite book at the moment? 'Hacking the Divine' by Stephen Garner
+- Favourite artist at the moment: Matthew Barney
+- Favourite thing to do at the moment: to learn new things
+
