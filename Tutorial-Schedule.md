@@ -8,7 +8,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 ## Week 7 - Monday 15th November 2021 (week 46 of 52)
 
 1. 1030-1050: Levi Kouakou
-2. 1100-1120: Vlad Balan
+2. 1100-1120: Huda Caglayan
 3. 1130-1150: Tom Barling Gasson
 4. 1200-1220: Izzy Bassi
 5. 1230-1250: Callum Beale
