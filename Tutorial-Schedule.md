@@ -5,33 +5,17 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 6 - Monday 8th November 2021 (week 45 of 52)
-
-1. 1030-1050: Celune Acheampong
-2. 1100-1120: Lalma Takoor
-3. 1130-1150: Rosa Tweedale Gamsu
-4. 1200-1220: Robyn Valentine
-5. 1230-1250: Morgan Vant Hoff
-6. 1400-1420: Wiktoria Witczak
-7. 1430-1450: Phoebe Price
-8. 1500-1520: Connie Balaam
-9. 1530-1550: April Y Chu
-10. 1600-1620: Yufan Liu
-11. 1630-1650: Tingting Peng
-12. 1700-1720: Alex-Vasile Pavelescu
-
 ## Week 7 - Monday 15th November 2021 (week 46 of 52)
 
-1. 1030-1050: TBC
-2. 1100-1120: TBC
-3. 1130-1150: TBC
-4. 1200-1220: TBC
-5. 1230-1250: TBC
-6. 1400-1420: TBC
-7. 1430-1450: TBC
-8. 1500-1520: TBC
-9. 1530-1550: TBC
-10. 1700-1720: TBC
+1. 1030-1050: Levi Kouakou
+2. 1100-1120: Vlad Balan
+3. 1130-1150: Tom Barling Gasson
+4. 1200-1220: Izzy Bassi
+5. 1230-1250: Callum Beale
+6. 1400-1420: Maria Bernal Abracos
+7. 1430-1450: Zak Berry
+8. 1500-1520: Timeea Bolobita
+9. 1530-1550: Beatrice Bredikyte
 
 ## Week 8 - Monday 22nd November 2021 (week 47 of 52)
 
@@ -150,3 +134,18 @@ Old tutorials:
 8. 1600-1620: Oliver Shipton
 9. 1630-1650: Jordan Sterry
 10. 1700-1720: Dolores Swann
+
+## Week 6 - Monday 8th November 2021 (week 45 of 52)
+
+1. 1030-1050: Celune Acheampong
+2. 1100-1120: Lalma Takoor
+3. 1130-1150: Rosa Tweedale Gamsu
+4. 1200-1220: Robyn Valentine
+5. 1230-1250: Morgan Vant Hoff
+6. 1400-1420: Wiktoria Witczak
+7. 1430-1450: Phoebe Price
+8. 1500-1520: Connie Balaam
+9. 1530-1550: April Y Chu
+10. 1600-1620: Yufan Liu
+11. 1630-1650: Tingting Peng
+12. 1700-1720: Alex-Vasile Pavelescu
