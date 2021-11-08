@@ -352,11 +352,11 @@ irenesuosalo](https://www.instagram.com/irenesuosalo/)
 [Vanessa Atanes-Enepi](https://joelgethinlewis.com/) X-pert Killah [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Vanessa, she/her
-- How are you feeling today? okie 
+- How are you feeling today? like I need a nap 
 - What course are you doing at UAL? Graphic Communication Design at CSM
-- Favourite song at the moment? [A.G Cook Being Harsh](https://bleep.com/release/245260-nathan-fake-sandstone?lang=en)
-- Favourite book at the moment? 
-- Favourite artist at the moment: 
+- Favourite song at the moment? Spill the milk Eartheater https://open.spotify.com/track/7heSEv21iLJsWTyCfIZLJ1?si=2616c04e7f104f4b
+- Favourite book at the moment? Not a book but listening to Staying Creative Between Beauty and Chaos in Rio de Janeiro https://norient.com/#snap_1298
+- Favourite artist at the moment: Holly Herndon
 - Favourite thing to do at the moment: complain
 
 
