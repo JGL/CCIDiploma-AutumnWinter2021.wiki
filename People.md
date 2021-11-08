@@ -553,6 +553,15 @@ my elite wu tang name is "stylist slashing"
 - Favourite thing to do at the moment: Getting lost while exploring London
 
 
+Phoebe Price aka Violent Genius - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Phoebe she/her 
+- How are you feeling today? boomin
+- What course are you doing at UAL? fine art: Painting @ camberwell 
+- Favourite song at the moment? green genade- de ambassade 
+- Favourite book at the moment? wasp factory - Ian banks 
+- Favourite artist at the moment: Mary Lovelace 0'neal 
+- Favourite thing to do at the moment: keeping busy 
+
 [Vasilisa](instagram.com/skasca) aka _Vasia_ aka  [B-loved Watcher](https://www.mess.be/inickgenwuname.php).
 
 - _How to you want people to address you?_   Vasia, she/her
