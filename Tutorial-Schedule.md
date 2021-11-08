@@ -31,9 +31,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 7. 1430-1450: TBC
 8. 1500-1520: TBC
 9. 1530-1550: TBC
-10. 1600-1620: TBC
-11. 1630-1650: TBC
-12. 1700-1720: TBC
+10. 1700-1720: TBC
 
 ## Week 8 - Monday 22nd November 2021 (week 47 of 52)
 
