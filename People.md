@@ -145,12 +145,12 @@ Lauren Gray aka Fearless Demon<3 - via the Wu-Tang name generator.
 - Favourite artist at the moment: Feeling kinda disconnected from the art world atm but Ryoji Ikea’s exhibition was siiiick 
 - Favourite thing to do at the moment: definitely re-watch my favourite childhood shows n movies 
 
-[Vlad Bălan](https://www.instagram.com/vlad__balan/) aka [Tuff Conqueror - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+Vlad Bălan aka [Tuff Conqueror - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Vlad, he/him
-- How are you feeling today? Hopeful
+- How are you feeling today? Tired, clock changes are confusing, right?
 - What course are you doing at UAL? I'm a student on BA Graphic Communication Design at Central Saint Martins
-- Favourite song at the moment? [Rever by Bicep](https://www.youtube.com/watch?v=ynuTFCdICVM)
+- Favourite song at the moment? [Ross From Friends - Revellers](https://www.youtube.com/watch?v=bpjdaUhR-Rc)
 - Favourite artist at the moment: Yuri Suzuki, check his latest installation [here](https://www.mayfairldn.com/stories/sonic-boom/)
 - Favourite thing to do at the moment: (Slowly) Learning how to produce music and play with sound in [Ableton](https://www.ableton.com)
 
