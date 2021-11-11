@@ -278,7 +278,7 @@ Antonia Del Ens aka [Intellectual Mastermind - via the Wu-Tang name generator th
 - How to you want people to address you? Antonia, she/they
 - How are you feeling today? Big brained
 - What course are you doing at UAL? Fine Art in the 3D Pathway + CCI
-- Favourite song at the moment? [Why by Carly Simpson](https://youtu.be/aW8UnXzP3ms) too catchy I love it
+- Favourite song at the moment? [Why by Carly Simon](https://youtu.be/aW8UnXzP3ms) too catchy I love it
 - Favourite book at the moment? Wouldn't say it's a favourite but my current read is [Dune by Frank Herbert](https://en.wikipedia.org/wiki/Dune_(novel))
 - Favourite artist at the moment: [Sage Jenson](https://sagejenson.com)
 - Favourite thing to do at the moment: Reading!!! Everything at once 
