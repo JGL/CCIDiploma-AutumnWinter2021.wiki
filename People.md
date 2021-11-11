@@ -276,12 +276,12 @@ Maud.
 Antonia Del Ens aka [Intellectual Mastermind - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Antonia, she/they
-- How are you feeling today? Confused.com
+- How are you feeling today? Big brained
 - What course are you doing at UAL? Fine Art in the 3D Pathway + CCI
-- Favourite song at the moment? [Photograph by offonoff](https://open.spotify.com/track/0PkpRtJqrwuXhbdtJuQm7E?si=9e3af1bdadbd4739) a good song for transport
-- Favourite book at the moment? [A Wild Sheep Chase by Haruki Murakami](https://www.harukimurakami.com/book/a-wild-sheep-chase)
-- Favourite artist at the moment: [Zineb Sedaria](https://www.zinebsedira.com)
-- Favourite thing to do at the moment: Study subjects completely unrelated to my practice. I've been looking into Psychology and sense memory
+- Favourite song at the moment? [Why by Carly Simpson](https://youtu.be/aW8UnXzP3ms) too catchy I love it
+- Favourite book at the moment? Wouldn't say it's a favourite but my current read is [Dune by Frank Herbert](https://en.wikipedia.org/wiki/Dune_(novel))
+- Favourite artist at the moment: [Sage Jenson](https://sagejenson.com)
+- Favourite thing to do at the moment: Reading!!! Everything at once 
 
 How to you want people to address you? Zak, he/him
 
