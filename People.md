@@ -624,3 +624,12 @@ Alex Pavelescu
 - Favourite artist at the moment: Matthew Barney
 - Favourite thing to do at the moment: to learn new things
 
+Colin Reineberg
+
+* How to you want people to address you? Colin, He/him
+* How are you feeling today? feelin' gooooooood
+* What course are you doing at UAL? Graduate Diploma for Creative Computing
+* Favourite song at the moment? Solo - Frank Ocean
+* Favourite book at the moment? How to do nothing - jenny odell  
+* Favourite artist at the moment: Kazuo Shiraga of the Gutai Group
+* Favourite thing to do at the moment: Write music, cook, visit galleries
