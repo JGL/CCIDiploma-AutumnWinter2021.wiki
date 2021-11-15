@@ -48,8 +48,6 @@ Bertie Garnett
 - Favourite artist at the moment: Marguerite Humaeu 
 - Favourite thing to do at the moment: Read and paint
 
-Tom Barling Gasson aka wrecker well-thought-of - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino.
-
 Chiara Pesci aka Genus Mustela Master via wu-tang
 
 * How to you want people to address you? Chiara, she/her
@@ -60,14 +58,14 @@ Chiara Pesci aka Genus Mustela Master via wu-tang
 * Favourite artist at the moment: @threadstories on instagram 
 * Favourite thing to do at the moment: drink wine and paint 
  
-
-How to you want people to address you? Tom, he/him
-How are you feeling today? Nervous!
-What course are you doing at UAL? I'm a Student on BA GCD at CSM
-Favourite song at the moment? Dinosaur by Fog Lake (https://www.youtube.com/watch?v=m5hHXKIg8oY&ab_channel=DavidDeanBurkhart)
-Favourite book at the moment? Art Since 1900 - Hal Foster
-Favourite artist at the moment: Marco Tirelli (https://cardigallery.com/exhibitions/marco-tirelli/)
-Favourite thing to do at the moment: Go to this cafe called Italo in Vauxhall
+Tom Barling Gasson aka wrecker well-thought-of - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino.
+* How to you want people to address you? Tom, he/him
+* How are you feeling today? Nervous!
+* What course are you doing at UAL? I'm a Student on BA GCD at CSM
+* Favourite song at the moment? Dinosaur by Fog Lake (https://www.youtube.com/watch?v=m5hHXKIg8oY&ab_channel=DavidDeanBurkhart)
+* Favourite book at the moment? Art Since 1900 - Hal Foster
+* Favourite artist at the moment: Marco Tirelli (https://cardigallery.com/exhibitions/marco-tirelli/)
+* Favourite thing to do at the moment: Go to this cafe called Italo in Vauxhall
 
 Huda Caglayan - Mercenary Offensive aka @laaatow
 How do you want people to address you? Huda, they/ them
@@ -96,7 +94,6 @@ Beatrice Bredikyte [aka Lord Unhinged](https://www.mess.be/inickgenwuname.php) M
  Favourite book at the moment? Currently reading Drive your Plow Over the Bones of the Dead by Olga Tokarczuk and Mercies, a selection of poems by Anne Sexton
 - Favourite artist at the moment: Hito Steyerl
 - Favourite thing to do at the moment: Hang out with my rats and bake vegan cakes ^_^
-
 
 [Vincenzo Ottino](https://vincenzoottino.hotglue.me/) aka Drunken Criminal via the Wu-Tang name generator (ironical for a nondrinker, isn't it?)
 - How to you want people to address you? Vincenzo (pronounced as vin·chen·zow) but also Vincent or Vince works too, he/they
@@ -171,9 +168,7 @@ Elliott Luke Highmore www.janarmean.co.uk
 - What is your favourite song at the moment? Playground Love by Air
 - What is your book at the moment? Notes from Underground by Dostoevsky 
 
-
 Robyn Tryphena Valentine aka intellectual wizard via wu tang
-
 - How to you want people to address you? Robyn/ bobs, she/her
 - How are you feeling today? fantastic 
 - What course are you doing at UAL? fine art painting @ camberwell 
@@ -184,7 +179,6 @@ Robyn Tryphena Valentine aka intellectual wizard via wu tang
 
 
 [Jordan Sterry](https://www.instagram.com/jordan.sterry/) aka [Profound Assassin - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-
 - How to you want people to address you? Jordan, he/him
 - How are you feeling today? ~~Broke~~ Baroque
 - What course are you doing at UAL? BA Graphic Communication Design @ Central Saint Martins + CCI Diploma
@@ -194,7 +188,6 @@ Robyn Tryphena Valentine aka intellectual wizard via wu tang
 - Favourite thing to do at the moment: Frag in [Quake](https://www.youtube.com/watch?v=CGj4gXyCzg0)
 
 Connie Radford aka [Scratchin Pupil - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-
 - How to you want people to address you? Connie, she/her
 - How are you feeling today? Happy to be here
 - What course are you doing at UAL? BA Fine Art Painting @ Camberwell + CCI Diploma 
