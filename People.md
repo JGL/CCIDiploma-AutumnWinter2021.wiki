@@ -624,6 +624,17 @@ Alex Pavelescu
 - Favourite artist at the moment: Matthew Barney
 - Favourite thing to do at the moment: to learn new things
 
+Roberto Chiurazzi aka Smiling Ninja
+
+- How to you want people to address you? Roberto he/him
+- How are you feeling today? tired
+- What course are you doing at UAL? BA Sound Arts & Design at LCC
+- Favourite song at the moment? Build a Snowman (Crazy Remix), Loto Retina
+- Favourite book at the moment? Current of Music: Elements of a Radio Theory, Theodor W. Adorno
+- Favourite artist at the moment: Manfred Willmann
+- Favourite thing to do at the moment: sleep
+
+
 Colin Reineberg
 
 * How to you want people to address you? Colin, He/him
