@@ -15,7 +15,7 @@ Selin Guner aka Unlucky Overlord - via the Wu-Tang name generator that Donald Gl
 * What course are you doing at UAL? My main degree is Fine Art:Sculpture
 * Favourite song at the moment? [Bridge by OVERWERK](https://www.youtube.com/watch?v=4g-kJ0qiskw)
 * Favourite book at the moment? currently reading The Castle by Franz Kafka
-* Favourite artist at the moment: Becky Beasley and always Rei Kawakubo
+* Favourite artist at the moment: [Becky Beasley](https://www.beckybeasley.com/) and always [Rei Kawakubo](https://en.wikipedia.org/wiki/Rei_Kawakubo)
 * Favourite thing to do at the moment: reading!
 
 Eleanor aka Bittah Wanderer
