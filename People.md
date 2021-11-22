@@ -471,7 +471,7 @@ Naomi-liu
   To visit the university , walk around outside and join the class in person.Because i have been quarantineed for several days and 
   it’s really exhausted.
 
-"Mellon" -the OG G
+Jack Carr - the OG G
 - How to you want people to address you? 
 Jack, he/she
 - How are you feeling today? 
