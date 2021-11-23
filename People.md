@@ -629,9 +629,9 @@ Alex Pavelescu
 - How to you want people to address you? Alex he/him
 - How are you feeling today? efficient
 - What course are you doing at UAL? BA Fine Art: Sculpture at Camberwell
-- Favourite song at the moment? Cafe Sputnik electronic exotica from Russia
-- Favourite book at the moment? 'Hacking the Divine' by Stephen Garner
-- Favourite artist at the moment: Matthew Barney
+- Favourite song at the moment? [Cafe Sputnik electronic exotica from Russia](https://www.youtube.com/watch?v=DB2d98ReRRA)
+- Favourite book at the moment? ['Hacking the Divine' by Stephen Garner](http://sssn.szm.com/cyberspace/Garner05.pdf)
+- Favourite artist at the moment: [Matthew Barney](https://www.tate.org.uk/art/artists/matthew-barney-2362)
 - Favourite thing to do at the moment: to learn new things
 
 Roberto Chiurazzi aka Smiling Ninja
