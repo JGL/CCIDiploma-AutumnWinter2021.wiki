@@ -5,35 +5,19 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 8 - Monday 22nd November 2021 (week 47 of 52)
-
-1. 1030-1050: Jack Carr
-2. 1130-1150: Robert Chiurazzi
-3. 1200-1220: Thom Deane
-4. 1230-1250: Antonia Del Ens
-5. 1400-1420: Lenka Della-Porta
-6. 1430-1450: Kate Fisher
-7. 1500-1520: Alice Deptiva
-8. 1530-1550: Bertie Garnett
-9. 1600-1620: Lauren Gray
-10. 1630-1650: Owen Green
-11. 1700-1720: Selin Guner
-12. 1730-1750: Neil Chikono 
-
 ## Week 9 - Monday 29th November 2021 (week 48 of 52)
 
-1. 1030-1050: TBC
-2. 1100-1120: TBC
-3. 1130-1150: TBC
-4. 1200-1220: TBC
-5. 1230-1250: TBC
-6. 1400-1420: TBC
-7. 1430-1450: TBC
-8. 1500-1520: TBC
-9. 1530-1550: TBC
-10. 1600-1620: TBC
-11. 1630-1650: TBC
-12. 1700-1720: TBC
+1. 1100-1120: Jordan Hall
+2. 1130-1150: Sohyun Han
+3. 1200-1220: Archie Hassall
+4. 1230-1250: Elliott Highmore
+5. 1400-1420: Max Hilder
+6. 1430-1450: Megan Kennealy
+7. 1500-1520: Ronnie Longfewll
+8. 1530-1550: Iker Luengo
+9. 1600-1620: Zahra Massey
+10. 1630-1650: Sarah-Fay Matloub
+11. 1700-1720: Caitriona McAllister
 
 ## Week 10 - Monday 6th December 2021 (week 49 of 52)
 
@@ -150,3 +134,19 @@ Old tutorials:
 7. 1430-1450: Zak Berry
 8. 1500-1520: Timeea Bolobita
 9. 1530-1550: Beatrice Bredikyte
+
+
+## Week 8 - Monday 22nd November 2021 (week 47 of 52)
+
+1. 1030-1050: Jack Carr
+2. 1130-1150: Robert Chiurazzi
+3. 1200-1220: Thom Deane
+4. 1230-1250: Antonia Del Ens
+5. 1400-1420: Lenka Della-Porta
+6. 1430-1450: Kate Fisher
+7. 1500-1520: Alice Deptiva
+8. 1530-1550: Bertie Garnett
+9. 1600-1620: Lauren Gray
+10. 1630-1650: Owen Green
+11. 1700-1720: Selin Guner
+12. 1730-1750: Neil Chikono 
