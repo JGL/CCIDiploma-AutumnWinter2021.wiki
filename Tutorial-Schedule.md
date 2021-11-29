@@ -22,7 +22,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 1. 1030-1050: Megan Kennealy
 2. 1100-1120: Sohyun Han
 3. 1130-1150: Max Hilder
-4. 1200-1220: TBC
+4. 1200-1220: Elliott Highmore
 5. 1230-1250: TBC
 6. 1400-1420: TBC
 7. 1430-1450: TBC
