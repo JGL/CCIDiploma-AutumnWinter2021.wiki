@@ -21,7 +21,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 ## Week 10 - Monday 6th December 2021 (week 49 of 52)
 
 1. 1030-1050: Megan Kennealy
-2. 1100-1120: TBC
+2. 1100-1120: Sohyun Han
 3. 1130-1150: TBC
 4. 1200-1220: TBC
 5. 1230-1250: TBC
