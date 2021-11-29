@@ -12,16 +12,15 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 3. 1200-1220: Archie Hassall
 4. 1230-1250: Elliott Highmore
 5. 1400-1420: Max Hilder
-6. 1430-1450: Megan Kennealy
-7. 1500-1520: Ronnie Longfewll
-8. 1530-1550: Iker Luengo
-9. 1600-1620: Zahra Massey
-10. 1630-1650: Sarah-Fay Matloub
-11. 1700-1720: Caitriona McAllister
+6. 1500-1520: Ronnie Longfewll
+7. 1530-1550: Iker Luengo
+8. 1600-1620: Zahra Massey
+9. 1630-1650: Sarah-Fay Matloub
+10. 1700-1720: Caitriona McAllister
 
 ## Week 10 - Monday 6th December 2021 (week 49 of 52)
 
-1. 1030-1050: TBC
+1. 1030-1050: Megan Kennealy
 2. 1100-1120: TBC
 3. 1130-1150: TBC
 4. 1200-1220: TBC
