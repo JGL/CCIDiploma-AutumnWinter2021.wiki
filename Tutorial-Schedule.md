@@ -11,7 +11,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1130-1150: Sohyun Han
 3. 1200-1220: Archie Hassall
 4. 1230-1250: Elliott Highmore
-5. 1500-1520: Ronnie Longfewll
+5. 1500-1520: Ronnie Longfellow
 6. 1530-1550: Iker Luengo
 7. 1600-1620: Zahra Massey
 8. 1630-1650: Sarah-Fay Matloub
