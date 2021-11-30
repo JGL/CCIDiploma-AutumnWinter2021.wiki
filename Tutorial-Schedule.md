@@ -5,25 +5,13 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 9 - Monday 29th November 2021 (week 48 of 52)
-
-1. 1100-1120: Jordan Hall
-2. 1130-1150: Sohyun Han
-3. 1200-1220: Archie Hassall
-4. 1230-1250: Elliott Highmore
-5. 1500-1520: Ronnie Longfellow
-6. 1530-1550: Iker Luengo
-7. 1600-1620: Zahra Massey
-8. 1630-1650: Sarah-Fay Matloub
-9. 1700-1720: Caitriona McAllister
-
 ## Week 10 - Monday 6th December 2021 (week 49 of 52)
 
 1. 1030-1050: Megan Kennealy
 2. 1100-1120: Sohyun Han
 3. 1130-1150: Max Hilder
 4. 1200-1220: Elliott Highmore
-5. 1230-1250: TBC
+5. 1230-1250: Izzy Bassi
 6. 1400-1420: TBC
 7. 1430-1450: TBC
 8. 1500-1520: TBC
@@ -148,3 +136,15 @@ Old tutorials:
 10. 1630-1650: Owen Green
 11. 1700-1720: Selin Guner
 12. 1730-1750: Neil Chikono 
+
+## Week 9 - Monday 29th November 2021 (week 48 of 52)
+
+1. 1100-1120: Jordan Hall
+2. 1130-1150: Sohyun Han
+3. 1200-1220: Archie Hassall
+4. 1230-1250: Elliott Highmore
+5. 1500-1520: Ronnie Longfellow
+6. 1530-1550: Iker Luengo
+7. 1600-1620: Zahra Massey
+8. 1630-1650: Sarah-Fay Matloub
+9. 1700-1720: Caitriona McAllister
