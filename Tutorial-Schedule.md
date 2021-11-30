@@ -12,13 +12,10 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 3. 1130-1150: Max Hilder
 4. 1200-1220: Elliott Highmore
 5. 1230-1250: Izzy Bassi
-6. 1400-1420: TBC
-7. 1430-1450: TBC
-8. 1500-1520: TBC
-9. 1530-1550: TBC
-10. 1600-1620: TBC
-11. 1630-1650: TBC
-12. 1700-1720: TBC
+6. 1400-1420: Daniel Melkvi
+7. 1430-1450: Alice Murray
+8. 1500-1520: Lauren Nasrallah
+9. 1530-1550: Jade Nicklin
 
 Winter break follows.
 
