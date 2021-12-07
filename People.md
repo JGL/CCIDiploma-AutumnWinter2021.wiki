@@ -8,6 +8,16 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 - Favourite artist at the moment: Annie Albers
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/) for the third time through lockdown, after I got injured, again
 
+Alice Murray aka Wacko Prophet aka [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Alice, she/her
+- How are you feeling today? OK!
+- What course are you doing at UAL? Fine Art, Drawing at Camberwell
+- Favourite song at the moment? [Aaliyah - More Than Woman](https://www.youtube.com/watch?v=u4J3BgoagBY)
+- Favourite book at the moment? I don't like reading!
+- Favourite artist at the moment: Oh my god, I can't say
+- Favourite thing to do at the moment: Hang out with my friends
+
 Selin Guner aka Unlucky Overlord - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino.
 
 * How to you want people to address you? Selin, She/Her
