@@ -17,7 +17,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 8. 1500-1520: Klaudia Pacharew
 9. 1530-1550: Chiara Pesci
 10. 1600-1620: Vasilisa Petrova
-11: 1630-1700: Anastasia Prosina
+11. 1630-1700: Anastasia Prosina
 
 Block 2 follows.
 
