@@ -8,7 +8,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 ## Week 12 - Monday 17th January 2022 (week 3 of 52)
 
 1. 1030-1050: Constance Radford
-2. 1100-1120: Elenanor Renwick
+2. 1100-1120: Eleanor Renwick
 3. 1130-1150: Ella Ross-Leahy
 4. 1200-1220: Ophelie Selz
 5. 1230-1250: Issac Semyao
