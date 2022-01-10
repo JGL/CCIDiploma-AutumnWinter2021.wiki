@@ -5,19 +5,21 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 11 - Monday 10th January 2022 (week 2 of 52)
+## Week 12 - Monday 17th January 2022 (week 3 of 52)
 
-1. 1030-1050: Sohyun Han
-2. 1100-1120: Beth Seboo
-3. 1130-1150: Colin Reinberg
-4. 1200-1220: Alice Murray
-5. 1230-1250: Vincenzo Ottino
-6. 1400-1420: Max Owen
+1. 1030-1050: Constance Radford
+2. 1100-1120: Elenanor Renwick
+3. 1130-1150: Ella Ross-Leahy
+4. 1200-1220: Ophelie Selz
+5. 1230-1250: Issac Semyao
+6. 1400-1420: Gil Sherman
 7. 1430-1450: Rowan Pacey
-8. 1500-1520: Klaudia Pacharew
-9. 1530-1550: Chiara Pesci
-10. 1600-1620: Vasilisa Petrova
-11. 1630-1700: Anastasia Prosina
+8. 1500-1520: Jordan Sterry
+9. 1530-1550: Dolores Swann
+10. 1600-1620: William aka Lucien Sylvester
+11. 1630-1700: Lalma Takoor
+12. 1700-1720: Rosa Tweedale Gamsu
+13. 1730-1750: Robyn Valentine
 
 Block 2 follows.
 
@@ -161,3 +163,17 @@ Old tutorials:
 9. 1530-1550: Jade Nicklin
 
 Winter break follows
+
+## Week 11 - Monday 10th January 2022 (week 2 of 52)
+
+1. 1030-1050: Sohyun Han
+2. 1100-1120: Beth Seboo
+3. 1130-1150: Colin Reinberg
+4. 1200-1220: Alice Murray
+5. 1230-1250: Vincenzo Ottino
+6. 1400-1420: Max Owen
+7. 1430-1450: Rowan Pacey
+8. 1500-1520: Klaudia Pacharew
+9. 1530-1550: Chiara Pesci
+10. 1600-1620: Vasilisa Petrova
+11. 1630-1700: Anastasia Prosina
