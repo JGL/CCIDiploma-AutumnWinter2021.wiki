@@ -13,7 +13,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1200-1220: Ophelie Selz
 5. 1230-1250: Issac Semyao
 6. 1400-1420: Gil Sherman
-7. 1430-1450: Rowan Pacey
+7. 1430-1450: Morgan Vant Hoff
 8. 1500-1520: Jordan Sterry
 9. 1530-1550: Dolores Swann
 10. 1600-1620: William aka Lucien Sylvester
