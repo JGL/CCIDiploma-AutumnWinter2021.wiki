@@ -7,7 +7,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 12 - Monday 17th January 2022 (week 3 of 52)
 
-1. 1030-1050: Constance Radford
+1. 1030-1050: Robyn Valentine
 2. 1100-1120: Eleanor Renwick
 3. 1130-1150: Ella Ross-Leahy
 4. 1200-1220: Ophelie Selz
@@ -19,7 +19,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 10. 1600-1620: William aka Lucien Sylvester
 11. 1630-1700: Lalma Takoor
 12. 1700-1720: Rosa Tweedale Gamsu
-13. 1730-1750: Robyn Valentine
+13. 1730-1750: Constance Radford
 
 Block 2 follows.
 
