@@ -664,3 +664,18 @@ Colin Reineberg
 * Favourite book at the moment? How to do nothing - jenny odell  
 * Favourite artist at the moment: Kazuo Shiraga of the Gutai Group
 * Favourite thing to do at the moment: Write music, cook, visit galleries
+
+
+
+
+Morgan van't Hoff: 
+aka jgl aka 'Shriekin� Wanderer'
+
+- How to you want people to address you? Morgan, he/him
+- How are you feeling today? Excited!
+- What course are you doing at UAL? fine art painting at camberwell collage of arts
+- Favourite song at the moment? 
+- Favourite book at the moment? Cat's Cradle, Kurt Vonnegut
+- Favourite artist at the moment: George Baselitz(painter), Diego Moriyama(photographer)
+- Favourite thing to do at the moment: learning how to code
+
