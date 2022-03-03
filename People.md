@@ -633,7 +633,7 @@ Wiktoria Witczak
 - Favourite song at the moment? Ziomcy - Stary Ford/ Zdejm kapelusz
 - Favourite book at the moment? 'The Scent of a Man' by Agneta Pleijel
 - Favourite artist at the moment: Craig Boagey
-- Favourite thing to do at the moment: video calling
+- Favourite thing to do at the moment: video calls
 
 Alex Pavelescu
 - How to you want people to address you? Alex he/him
